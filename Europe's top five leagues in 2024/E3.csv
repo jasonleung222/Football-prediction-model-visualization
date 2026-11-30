@@ -1,0 +1,498 @@
+Div,Date,HomeTeam,AwayTeam,FTHG,FTAG,FTR,Referee,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR
+E3,02/08/2025,Accrington,Gillingham,1,1,D,O Yates,10,8,3,0,3,3,2,2,0,0
+E3,02/08/2025,Barnet,Fleetwood Town,0,2,A,A Bannister,19,12,6,7,8,2,0,0,0,0
+E3,02/08/2025,Bristol Rvs,Harrogate,0,1,A,C Brook,17,7,2,3,13,4,1,3,0,0
+E3,02/08/2025,Cambridge,Cheltenham,1,0,H,C Hicks,13,7,4,2,4,2,0,2,0,0
+E3,02/08/2025,Chesterfield,Barrow,1,0,H,A Young,7,10,3,1,4,3,1,1,0,0
+E3,02/08/2025,Colchester,Tranmere,1,1,D,D Rock,10,10,2,2,4,5,2,2,0,0
+E3,02/08/2025,Grimsby,Crawley Town,3,0,H,S Jackson,20,5,6,1,10,3,0,2,0,0
+E3,02/08/2025,Milton Keynes Dons,Oldham,0,0,D,M Russell,5,5,0,1,7,3,1,3,0,0
+E3,02/08/2025,Salford,Crewe,1,3,A,N Hair,11,22,5,10,7,10,4,2,0,0
+E3,02/08/2025,Shrewsbury,Bromley,0,0,D,Z Kennard-Kettle,7,17,2,2,4,5,3,1,0,0
+E3,02/08/2025,Walsall,Swindon,2,1,H,O Mackey,5,16,4,5,1,5,2,1,1,0
+E3,02/08/2025,Newport County,Notts County,1,1,D,P Wright,6,13,1,5,2,6,1,1,0,0
+E3,09/08/2025,Notts County,Salford,1,2,A,A Bannister,9,11,3,5,1,7,3,3,0,0
+E3,09/08/2025,Tranmere,Shrewsbury,4,0,H,J O'Connor,10,12,6,3,2,5,1,1,0,1
+E3,09/08/2025,Barrow,Milton Keynes Dons,0,2,A,M Barlow,7,12,0,5,1,5,3,2,0,0
+E3,09/08/2025,Bromley,Barnet,2,0,H,L Swabey,9,10,3,2,6,6,3,1,0,0
+E3,09/08/2025,Cheltenham,Chesterfield,0,2,A,B Speedie,6,16,2,8,2,5,7,1,0,0
+E3,09/08/2025,Crawley Town,Newport County,1,2,A,J Oldham,18,7,6,3,6,3,0,2,0,0
+E3,09/08/2025,Crewe,Accrington,2,0,H,R Eley,15,9,4,3,8,2,1,2,0,0
+E3,09/08/2025,Fleetwood Town,Bristol Rvs,2,1,H,S Stockbridge,7,14,3,2,1,6,1,3,0,0
+E3,09/08/2025,Gillingham,Walsall,1,0,H,R Martin,8,6,2,2,5,2,3,3,0,0
+E3,09/08/2025,Harrogate,Grimsby,3,3,D,W Davis,8,13,3,4,3,4,5,3,0,0
+E3,09/08/2025,Oldham,Colchester,1,1,D,C Hicks,20,8,7,3,8,7,1,1,0,0
+E3,09/08/2025,Swindon,Cambridge,3,2,H,E Duckworth,9,10,5,4,2,7,2,1,0,0
+E3,16/08/2025,Chesterfield,Bristol Rvs,3,1,H,S Mulhall,21,7,10,3,5,4,3,3,0,1
+E3,16/08/2025,Oldham,Swindon,1,2,A,G Rollason,13,13,5,3,4,2,0,3,0,0
+E3,16/08/2025,Barnet,Walsall,1,2,A,A Byrne,10,6,3,2,7,1,2,0,1,0
+E3,16/08/2025,Barrow,Notts County,2,1,H,P Marsden,11,7,5,3,3,3,1,1,0,0
+E3,16/08/2025,Bromley,Fleetwood Town,2,2,D,O Mackey,17,14,5,4,7,2,4,2,0,0
+E3,16/08/2025,Cambridge,Harrogate,1,1,D,K Dowle,16,4,5,1,9,3,1,1,0,0
+E3,16/08/2025,Crewe,Crawley Town,1,0,H,S Stockbridge,13,16,2,4,7,3,4,2,0,0
+E3,16/08/2025,Grimsby,Newport County,2,1,H,Z Kennard-Kettle,22,12,6,3,12,3,2,3,0,0
+E3,16/08/2025,Milton Keynes Dons,Cheltenham,5,0,H,J Miles,16,9,8,2,3,1,1,4,0,0
+E3,16/08/2025,Salford,Accrington,2,1,H,M Corlett,10,12,3,4,5,1,1,1,0,0
+E3,16/08/2025,Shrewsbury,Colchester,0,2,A,M Barlow,8,9,1,4,6,1,2,1,1,0
+E3,16/08/2025,Tranmere,Gillingham,1,1,D,D Bourne,12,6,2,1,3,4,2,2,0,1
+E3,19/08/2025,Newport County,Salford,0,1,A,J Durkin,11,11,2,3,5,3,1,3,0,0
+E3,19/08/2025,Bristol Rvs,Oldham,0,0,D,J Oldham,13,10,4,1,4,1,3,2,0,0
+E3,19/08/2025,Cheltenham,Bromley,1,2,A,R Massey-Ellis,13,18,6,4,12,7,1,3,0,0
+E3,19/08/2025,Colchester,Cambridge,1,2,A,R Eley,9,12,3,4,2,11,2,4,0,0
+E3,19/08/2025,Crawley Town,Milton Keynes Dons,1,1,D,S Parkinson,12,15,6,6,8,11,4,1,0,0
+E3,19/08/2025,Fleetwood Town,Crewe,1,4,A,T Kirk,9,17,3,10,2,3,6,4,0,0
+E3,19/08/2025,Gillingham,Chesterfield,4,1,H,C Hicks,11,7,6,3,0,2,4,1,0,0
+E3,19/08/2025,Harrogate,Barrow,1,0,H,J O'Connor,22,17,5,1,4,6,0,0,0,0
+E3,19/08/2025,Swindon,Barnet,0,2,A,A Humphries,8,11,4,5,6,8,2,3,0,0
+E3,19/08/2025,Walsall,Grimsby,0,1,A,M Corlett,11,15,2,5,4,6,2,2,0,0
+E3,20/08/2025,Notts County,Shrewsbury,4,1,H,D Drysdale,11,7,8,2,4,4,3,3,0,0
+E3,23/08/2025,Newport County,Milton Keynes Dons,1,2,A,S Morland,10,17,3,4,3,7,1,2,0,0
+E3,23/08/2025,Walsall,Salford,1,0,H,J Oldham,18,6,6,3,5,2,2,1,0,0
+E3,23/08/2025,Accrington,Grimsby,1,1,D,R Martin,11,13,3,4,5,0,5,0,0,0
+E3,23/08/2025,Bristol Rvs,Cambridge,1,0,H,P Marsden,9,8,3,0,3,4,2,1,0,1
+E3,23/08/2025,Cheltenham,Barnet,0,1,A,S Jackson,11,15,1,6,1,4,1,1,0,1
+E3,23/08/2025,Colchester,Barrow,0,2,A,A Bannister,24,9,6,4,14,2,2,3,0,0
+E3,23/08/2025,Crawley Town,Tranmere,0,2,A,G Rollason,20,10,3,2,8,9,1,4,0,0
+E3,23/08/2025,Fleetwood Town,Oldham,1,1,D,B Speedie,12,22,4,3,4,8,2,0,0,0
+E3,23/08/2025,Gillingham,Crewe,1,0,H,A Byrne,17,7,5,2,4,3,2,2,0,0
+E3,23/08/2025,Harrogate,Chesterfield,1,2,A,S Copeland,9,13,3,5,6,5,0,1,0,0
+E3,23/08/2025,Notts County,Bromley,2,2,D,T Reeves,8,8,3,2,3,5,1,4,0,0
+E3,23/08/2025,Swindon,Shrewsbury,2,1,H,L Swabey,15,10,7,3,5,2,1,2,0,0
+E3,29/08/2025,Salford,Cheltenham,1,1,D,A Chilowicz,26,5,7,3,14,1,2,1,0,0
+E3,30/08/2025,Barrow,Fleetwood Town,0,1,A,T Reeves,8,19,1,6,4,9,2,3,1,0
+E3,30/08/2025,Crewe,Swindon,0,3,A,M Russell,9,19,3,9,3,4,1,1,0,0
+E3,30/08/2025,Barnet,Colchester,1,1,D,M Woods,15,7,6,2,8,3,2,0,0,0
+E3,30/08/2025,Bromley,Harrogate,2,0,H,A Young,17,7,6,3,3,4,2,2,0,0
+E3,30/08/2025,Cambridge,Newport County,2,0,H,G Rhodes,10,4,3,2,7,4,0,1,0,0
+E3,30/08/2025,Chesterfield,Crawley Town,2,2,D,B Toner,12,3,3,3,8,5,4,5,0,0
+E3,30/08/2025,Grimsby,Bristol Rvs,0,1,A,N Hair,12,7,2,3,9,8,1,3,0,0
+E3,30/08/2025,Milton Keynes Dons,Walsall,0,1,A,S Mulhall,18,6,5,2,5,3,2,1,0,0
+E3,30/08/2025,Oldham,Gillingham,0,1,A,S Jackson,11,8,3,2,7,2,5,3,0,0
+E3,30/08/2025,Shrewsbury,Accrington,0,0,D,O Mackey,17,9,5,4,2,6,3,3,0,0
+E3,30/08/2025,Tranmere,Notts County,1,2,A,Z Kennard-Kettle,15,7,2,4,8,3,5,2,0,0
+E3,06/09/2025,Newport County,Bristol Rvs,2,3,A,B Toner,11,12,5,4,1,3,1,3,0,0
+E3,06/09/2025,Barnet,Shrewsbury,1,3,A,K Dowle,15,11,6,4,6,3,1,5,0,0
+E3,06/09/2025,Barrow,Swindon,1,3,A,S Stockbridge,14,8,2,3,8,2,1,3,0,0
+E3,06/09/2025,Cambridge,Oldham,0,1,A,B Atkinson,14,6,3,4,11,2,3,2,0,0
+E3,06/09/2025,Cheltenham,Accrington,1,0,H,A Byrne,13,8,3,1,5,5,1,3,0,0
+E3,06/09/2025,Colchester,Crewe,1,1,D,G Rollason,14,5,7,1,3,2,2,4,0,0
+E3,06/09/2025,Harrogate,Crawley Town,0,1,A,T Parsons,21,13,6,3,5,7,1,3,0,1
+E3,06/09/2025,Milton Keynes Dons,Grimsby,2,3,A,O Mackey,8,13,2,8,6,5,2,1,1,0
+E3,06/09/2025,Notts County,Fleetwood Town,1,0,H,S Parkinson,13,13,4,6,9,5,3,3,0,0
+E3,06/09/2025,Salford,Tranmere,3,1,H,A Humphries,27,11,8,4,10,2,1,0,0,0
+E3,06/09/2025,Walsall,Chesterfield,1,0,H,Z Kennard-Kettle,7,9,2,0,7,2,2,4,1,0
+E3,06/09/2025,Bromley,Gillingham,2,2,D,J Durkin,16,15,6,5,5,7,2,2,0,0
+E3,13/09/2025,Accrington,Colchester,1,0,H,M Coy,16,5,8,0,5,4,2,3,0,1
+E3,13/09/2025,Crawley Town,Cheltenham,2,0,H,T Reeves,17,11,6,3,7,4,2,1,0,0
+E3,13/09/2025,Bristol Rvs,Barrow,2,1,H,S Allison,12,15,3,2,6,9,2,3,0,0
+E3,13/09/2025,Chesterfield,Milton Keynes Dons,1,1,D,E Duckworth,12,4,4,1,7,4,1,4,0,0
+E3,13/09/2025,Crewe,Barnet,1,2,A,D Bourne,11,12,5,5,5,6,0,4,0,0
+E3,13/09/2025,Fleetwood Town,Walsall,1,1,D,N Hair,9,13,2,2,6,6,1,1,0,0
+E3,13/09/2025,Gillingham,Notts County,1,0,H,S Mulhall,7,8,3,1,2,4,4,1,0,0
+E3,13/09/2025,Grimsby,Cambridge,1,1,D,G Rollason,11,11,5,4,5,5,3,4,0,0
+E3,13/09/2025,Oldham,Bromley,1,0,H,R Eley,16,14,6,3,8,8,2,1,0,0
+E3,13/09/2025,Shrewsbury,Salford,1,3,A,P Wright,17,11,3,3,7,4,1,2,0,0
+E3,13/09/2025,Swindon,Harrogate,3,1,H,S Jackson,22,7,7,4,6,7,2,2,0,0
+E3,13/09/2025,Tranmere,Newport County,1,1,D,A Young,14,11,4,4,3,2,2,3,0,0
+E3,20/09/2025,Cambridge,Fleetwood Town,2,1,H,L Swabey,23,9,5,3,10,1,1,0,0,0
+E3,20/09/2025,Harrogate,Shrewsbury,2,0,H,R Joyce,13,16,9,2,4,5,3,3,0,0
+E3,20/09/2025,Barnet,Grimsby,3,0,H,B Atkinson,19,7,5,1,9,4,2,0,0,0
+E3,20/09/2025,Barrow,Crewe,1,0,H,S Oldham,8,11,3,5,2,8,2,2,0,0
+E3,20/09/2025,Bromley,Chesterfield,2,2,D,C Brook,15,9,6,2,10,4,2,3,0,0
+E3,20/09/2025,Cheltenham,Oldham,0,3,A,P Tierney,9,22,2,9,6,7,3,0,0,0
+E3,20/09/2025,Colchester,Bristol Rvs,1,1,D,A Byrne,10,10,4,1,4,2,2,5,0,0
+E3,20/09/2025,Milton Keynes Dons,Accrington,1,2,A,S Jackson,7,15,3,6,3,5,3,2,1,0
+E3,20/09/2025,Newport County,Gillingham,1,3,A,L Doughty,15,12,7,6,5,5,2,4,0,0
+E3,20/09/2025,Notts County,Crawley Town,4,0,H,J Durkin,12,7,8,2,6,1,0,2,0,0
+E3,20/09/2025,Salford,Swindon,3,2,H,R Martin,11,11,7,6,6,10,1,2,0,0
+E3,20/09/2025,Walsall,Tranmere,4,2,H,E Duckworth,15,17,7,3,8,8,0,1,0,0
+E3,27/09/2025,Crewe,Notts County,2,1,H,P Tierney,9,17,3,6,8,5,3,4,0,0
+E3,27/09/2025,Oldham,Barnet,1,1,D,S Stockbridge,13,13,4,3,4,6,2,3,0,0
+E3,27/09/2025,Accrington,Walsall,1,3,A,R Joyce,19,8,5,5,8,3,0,1,0,0
+E3,27/09/2025,Bristol Rvs,Salford,2,1,H,G Rhodes,7,18,2,6,2,5,1,4,0,1
+E3,27/09/2025,Chesterfield,Newport County,4,1,H,S Parkinson,12,10,4,3,4,3,3,2,0,0
+E3,27/09/2025,Crawley Town,Barrow,1,2,A,M Corlett,20,18,6,8,12,7,3,3,0,0
+E3,27/09/2025,Fleetwood Town,Colchester,4,2,H,E Duckworth,18,12,7,4,4,1,0,0,0,0
+E3,27/09/2025,Gillingham,Harrogate,0,1,A,J Bell,18,7,2,2,12,1,1,1,0,0
+E3,27/09/2025,Grimsby,Cheltenham,7,1,H,C Brook,27,3,13,1,8,1,0,2,0,2
+E3,27/09/2025,Shrewsbury,Milton Keynes Dons,1,2,A,M Coy,11,7,4,4,7,1,2,0,0,0
+E3,27/09/2025,Swindon,Bromley,2,0,H,A Byrne,11,15,6,2,6,4,2,1,0,0
+E3,27/09/2025,Tranmere,Cambridge,0,0,D,A Herczeg,4,12,1,1,1,7,1,2,0,0
+E3,04/10/2025,Milton Keynes Dons,Gillingham,3,2,H,D Drysdale,13,14,4,4,3,4,2,3,0,0
+E3,04/10/2025,Newport County,Swindon,0,1,A,D Bourne,9,11,1,3,5,6,4,5,0,0
+E3,04/10/2025,Barnet,Accrington,2,0,H,N Hair,15,15,5,2,4,4,1,3,0,0
+E3,04/10/2025,Barrow,Shrewsbury,0,0,D,R Martin,7,10,2,1,3,7,2,2,0,0
+E3,04/10/2025,Bromley,Tranmere,3,3,D,J Oldham,17,9,8,4,8,2,2,3,1,0
+E3,04/10/2025,Cambridge,Crawley Town,3,1,H,C Brook,7,14,5,3,2,10,2,5,0,0
+E3,04/10/2025,Cheltenham,Fleetwood Town,2,0,H,S Mulhall,11,18,5,6,0,6,1,4,0,0
+E3,04/10/2025,Colchester,Chesterfield,6,2,H,L Swabey,23,6,13,2,3,3,1,1,0,0
+E3,04/10/2025,Notts County,Oldham,3,1,H,O Mackey,18,10,11,4,2,9,1,1,0,0
+E3,04/10/2025,Salford,Grimsby,0,2,A,S Parkinson,13,13,4,3,4,5,3,3,0,0
+E3,04/10/2025,Walsall,Bristol Rvs,2,1,H,S Martin,6,6,2,3,3,2,3,3,0,0
+E3,06/10/2025,Harrogate,Crewe,1,2,A,S Mather,10,14,1,3,3,6,2,0,0,0
+E3,11/10/2025,Accrington,Newport County,0,1,A,D Rock,12,7,2,2,4,3,1,1,0,0
+E3,11/10/2025,Bristol Rvs,Milton Keynes Dons,0,4,A,S Oldham,6,13,1,7,7,2,2,2,0,0
+E3,11/10/2025,Chesterfield,Salford,2,0,H,O Mackey,10,10,3,1,4,7,3,2,0,0
+E3,11/10/2025,Crawley Town,Walsall,1,1,D,A Young,16,9,8,4,4,7,2,2,0,0
+E3,11/10/2025,Crewe,Bromley,0,1,A,A Bannister,7,12,1,5,5,5,1,2,0,0
+E3,11/10/2025,Fleetwood Town,Harrogate,3,2,H,D Drysdale,16,13,5,5,4,3,0,0,0,0
+E3,11/10/2025,Gillingham,Cheltenham,1,1,D,A Chilowicz,30,11,10,1,11,2,0,2,0,0
+E3,11/10/2025,Grimsby,Colchester,1,2,A,J Bell,6,15,2,6,6,3,3,4,0,0
+E3,11/10/2025,Shrewsbury,Cambridge,2,0,H,M Russell,4,6,2,1,3,3,2,1,0,0
+E3,11/10/2025,Tranmere,Barnet,0,2,A,R Eley,13,14,0,4,2,6,0,4,0,1
+E3,11/10/2025,Oldham,Barrow,0,0,D,R Massey-Ellis,18,6,4,2,7,4,1,1,0,0
+E3,18/10/2025,Cambridge,Bromley,2,1,H,D Bourne,13,11,4,2,3,3,2,1,0,0
+E3,18/10/2025,Salford,Oldham,1,0,H,J Miles,29,15,8,5,7,7,3,2,0,1
+E3,18/10/2025,Accrington,Swindon,4,0,H,A Young,19,8,6,3,3,5,0,3,0,1
+E3,18/10/2025,Barnet,Notts County,0,1,A,M Woods,18,4,5,1,12,2,3,2,0,0
+E3,18/10/2025,Bristol Rvs,Tranmere,1,4,A,T Parsons,12,20,2,9,6,5,2,2,0,0
+E3,18/10/2025,Chesterfield,Fleetwood Town,1,1,D,D Whitestone,14,6,5,2,9,9,1,3,0,0
+E3,18/10/2025,Colchester,Harrogate,3,1,H,S Stockbridge,19,5,8,2,5,4,1,3,0,0
+E3,18/10/2025,Grimsby,Gillingham,1,0,H,Z Kennard-Kettle,24,3,9,2,6,2,3,4,0,2
+E3,18/10/2025,Milton Keynes Dons,Crewe,3,1,H,C Hicks,10,10,7,2,4,7,4,0,0,0
+E3,18/10/2025,Newport County,Cheltenham,0,2,A,P Wright,9,10,3,4,3,3,4,1,0,0
+E3,18/10/2025,Shrewsbury,Crawley Town,1,0,H,B Atkinson,13,15,4,3,6,6,3,3,0,1
+E3,18/10/2025,Walsall,Barrow,1,2,A,B Speedie,24,5,11,2,14,0,1,2,0,1
+E3,21/10/2025,Swindon,Notts County,2,2,D,D Rock,11,8,5,5,6,1,2,4,0,0
+E3,25/10/2025,Cheltenham,Walsall,1,0,H,O Yates,8,14,1,6,1,4,2,1,0,0
+E3,25/10/2025,Fleetwood Town,Accrington,2,1,H,T Reeves,15,13,7,2,7,9,1,3,0,0
+E3,25/10/2025,Barrow,Barnet,2,2,D,D Brown,6,18,3,9,4,7,2,1,1,0
+E3,25/10/2025,Bromley,Milton Keynes Dons,2,1,H,K Dowle,10,7,4,3,7,2,1,0,0,0
+E3,25/10/2025,Crawley Town,Bristol Rvs,4,0,H,R Eley,14,4,6,3,5,3,2,3,0,1
+E3,25/10/2025,Crewe,Grimsby,3,2,H,M Coy,11,12,5,2,3,3,1,1,0,0
+E3,25/10/2025,Gillingham,Salford,1,2,A,D Rock,14,13,7,2,5,5,2,5,0,0
+E3,25/10/2025,Harrogate,Newport County,0,3,A,S Mather,13,16,3,8,4,1,2,0,0,0
+E3,25/10/2025,Notts County,Cambridge,2,0,H,R Joyce,4,5,3,1,0,5,0,4,0,0
+E3,25/10/2025,Oldham,Shrewsbury,2,2,D,A Byrne,12,9,4,3,7,2,1,4,0,0
+E3,25/10/2025,Swindon,Colchester,0,0,D,L Doughty,9,9,1,1,1,5,1,0,0,0
+E3,25/10/2025,Tranmere,Chesterfield,1,1,D,S Oldham,13,9,6,4,4,7,0,2,0,0
+E3,28/10/2025,Accrington,Tranmere,1,1,D,M Woods,15,9,4,3,4,2,1,2,0,0
+E3,08/11/2025,Colchester,Bromley,0,2,A,A Humphries,10,7,2,3,9,2,2,3,0,0
+E3,08/11/2025,Crewe,Shrewsbury,3,1,H,T Reeves,21,16,6,2,7,4,2,4,0,0
+E3,08/11/2025,Barnet,Milton Keynes Dons,2,2,D,J Durkin,12,7,5,4,6,2,1,4,0,0
+E3,08/11/2025,Barrow,Grimsby,2,2,D,R Eley,11,17,4,6,3,2,3,1,0,0
+E3,08/11/2025,Bristol Rvs,Gillingham,0,1,A,A Young,17,7,4,2,12,3,1,4,0,0
+E3,08/11/2025,Chesterfield,Accrington,3,3,D,T Parsons,17,16,5,8,11,3,3,5,0,0
+E3,08/11/2025,Crawley Town,Fleetwood Town,2,1,H,L Swabey,21,7,5,1,11,3,2,2,0,1
+E3,08/11/2025,Harrogate,Oldham,0,1,A,D Rock,9,14,2,1,8,6,2,1,0,1
+E3,08/11/2025,Newport County,Walsall,2,4,A,B Atkinson,12,17,3,10,4,5,4,2,0,0
+E3,08/11/2025,Salford,Cambridge,0,0,D,O Yates,6,9,0,1,4,4,4,2,0,0
+E3,08/11/2025,Swindon,Tranmere,2,1,H,G Ward,18,8,7,2,8,3,3,3,0,0
+E3,10/11/2025,Cheltenham,Notts County,1,2,A,B Speedie,7,18,2,4,5,7,0,3,0,0
+E3,15/11/2025,Accrington,Bristol Rvs,3,1,H,S Stockbridge,9,10,5,2,3,5,3,3,0,0
+E3,15/11/2025,Bromley,Barrow,2,1,H,S Parkinson,15,7,6,2,4,1,1,2,0,0
+E3,15/11/2025,Cambridge,Barnet,0,0,D,S Mather,9,11,1,4,3,7,2,0,0,0
+E3,15/11/2025,Fleetwood Town,Swindon,1,1,D,R Eley,12,15,2,6,9,6,0,3,0,0
+E3,15/11/2025,Grimsby,Chesterfield,0,1,A,M Woods,12,8,4,1,11,5,2,3,0,0
+E3,15/11/2025,Milton Keynes Dons,Salford,2,0,H,R Joyce,6,11,4,4,3,4,2,2,0,0
+E3,15/11/2025,Notts County,Harrogate,1,1,D,S Oldham,15,3,3,1,11,1,0,2,0,0
+E3,15/11/2025,Oldham,Crewe,0,0,D,A Farmer,16,15,2,2,5,6,2,1,0,0
+E3,15/11/2025,Shrewsbury,Newport County,1,0,H,E Swallow,19,10,6,2,8,4,4,2,0,0
+E3,15/11/2025,Tranmere,Cheltenham,3,2,H,O Langford,13,14,4,4,2,7,2,1,0,0
+E3,15/11/2025,Walsall,Colchester,0,2,A,J Durkin,13,3,3,2,5,1,2,4,0,0
+E3,15/11/2025,Gillingham,Crawley Town,2,2,D,P Howard,17,20,9,8,8,7,1,2,0,0
+E3,22/11/2025,Gillingham,Barnet,1,1,D,B Atkinson,11,13,4,4,2,7,4,3,0,0
+E3,22/11/2025,Harrogate,Walsall,0,2,A,A Bannister,7,18,0,6,2,7,1,2,0,0
+E3,22/11/2025,Barrow,Cambridge,0,2,A,S Oldham,9,11,3,7,4,3,1,2,0,0
+E3,22/11/2025,Bromley,Salford,2,0,H,M Russell,10,15,3,5,4,7,0,2,0,0
+E3,22/11/2025,Cheltenham,Bristol Rvs,1,0,H,P Howard,4,17,1,3,6,7,4,1,0,0
+E3,22/11/2025,Crawley Town,Accrington,1,1,D,A Chilowicz,12,8,4,4,7,4,3,2,0,0
+E3,22/11/2025,Crewe,Chesterfield,3,3,D,D Rock,22,12,9,7,5,2,2,1,0,0
+E3,22/11/2025,Fleetwood Town,Shrewsbury,3,1,H,M Coy,13,13,6,3,3,2,0,1,1,0
+E3,22/11/2025,Notts County,Colchester,1,3,A,S Mather,15,8,4,4,4,3,1,3,0,0
+E3,22/11/2025,Oldham,Newport County,3,0,H,A Miller,19,10,7,3,9,6,2,1,0,0
+E3,22/11/2025,Swindon,Grimsby,2,2,D,O Yates,14,15,6,6,6,8,2,2,0,0
+E3,22/11/2025,Tranmere,Milton Keynes Dons,2,2,D,R Watkins,10,15,4,3,1,8,2,1,0,1
+E3,27/11/2025,Grimsby,Tranmere,1,2,A,W Finnie,13,6,6,2,5,1,0,4,0,0
+E3,29/11/2025,Accrington,Oldham,1,0,H,S Mather,7,16,1,5,2,6,4,2,0,0
+E3,29/11/2025,Milton Keynes Dons,Fleetwood Town,2,1,H,A Humphries,19,8,5,4,6,2,2,0,0,0
+E3,29/11/2025,Barnet,Harrogate,1,1,D,A Swallow,18,9,5,2,7,3,0,2,0,0
+E3,29/11/2025,Bristol Rvs,Notts County,0,1,A,E Duckworth,17,5,4,1,9,2,2,5,0,1
+E3,29/11/2025,Cambridge,Crewe,2,1,H,M Woods,16,5,6,4,10,1,1,2,0,0
+E3,29/11/2025,Chesterfield,Swindon,1,2,A,J Miles,13,11,2,5,7,3,1,3,0,1
+E3,29/11/2025,Colchester,Cheltenham,2,0,H,E Bell,9,9,5,2,1,1,1,2,0,0
+E3,29/11/2025,Newport County,Barrow,2,2,D,C Brook,10,13,5,4,2,2,0,1,0,0
+E3,29/11/2025,Salford,Crawley Town,4,3,H,M Coy,17,15,8,5,12,4,1,2,0,0
+E3,29/11/2025,Shrewsbury,Gillingham,3,3,D,A Farmer,17,16,5,3,1,9,2,2,0,0
+E3,29/11/2025,Walsall,Bromley,3,1,H,M Barlow,11,13,6,4,4,9,1,3,0,0
+E3,06/12/2025,Colchester,Gillingham,0,0,D,O Mackey,12,10,2,3,1,6,1,4,0,0
+E3,09/12/2025,Barnet,Bristol Rvs,4,0,H,L Swabey,20,10,9,3,9,5,2,1,0,0
+E3,09/12/2025,Barrow,Tranmere,0,3,A,A Miller,15,11,4,5,5,5,4,1,1,0
+E3,09/12/2025,Bromley,Crawley Town,3,1,H,D Rock,14,7,5,5,8,3,2,2,0,0
+E3,09/12/2025,Cambridge,Chesterfield,1,1,D,E Swallow,13,8,7,4,5,1,0,0,0,0
+E3,09/12/2025,Fleetwood Town,Salford,1,1,D,S Stockbridge,9,16,3,4,2,6,2,1,0,0
+E3,09/12/2025,Harrogate,Accrington,0,2,A,R Eley,5,8,1,4,3,6,2,1,0,0
+E3,09/12/2025,Notts County,Milton Keynes Dons,3,2,H,A Farmer,9,15,7,6,2,1,2,3,0,0
+E3,09/12/2025,Shrewsbury,Grimsby,1,1,D,S Mulhall,8,12,1,4,2,6,2,2,0,0
+E3,09/12/2025,Swindon,Cheltenham,0,1,A,S Mather,9,11,0,4,6,6,2,2,0,0
+E3,10/12/2025,Crewe,Newport County,2,2,D,E Duckworth,18,10,5,3,4,1,1,2,0,1
+E3,10/12/2025,Oldham,Walsall,0,1,A,S Parkinson,11,6,4,1,4,4,3,2,0,0
+E3,13/12/2025,Bristol Rvs,Swindon,0,3,A,A Bannister,11,18,1,6,4,7,1,0,1,1
+E3,13/12/2025,Salford,Colchester,4,3,H,S Oldham,16,14,10,7,5,3,3,0,0,0
+E3,13/12/2025,Accrington,Bromley,0,1,A,S Copeland,15,11,1,5,7,4,1,2,0,0
+E3,13/12/2025,Cheltenham,Harrogate,1,1,D,M Barlow,10,15,2,7,5,5,2,1,0,0
+E3,13/12/2025,Chesterfield,Barnet,3,1,H,P Wright,16,10,6,3,5,13,3,0,0,0
+E3,13/12/2025,Crawley Town,Oldham,2,2,D,C Breakspear,19,19,5,8,4,7,1,3,0,0
+E3,13/12/2025,Gillingham,Barrow,2,2,D,F Hallam,14,10,4,3,4,2,0,1,0,0
+E3,13/12/2025,Grimsby,Notts County,0,2,A,W Cartmel,16,9,4,2,6,3,1,3,0,0
+E3,13/12/2025,Milton Keynes Dons,Cambridge,1,1,D,J Oldham,13,12,4,3,7,4,2,1,0,0
+E3,13/12/2025,Newport County,Fleetwood Town,0,2,A,M Corlett,13,16,2,6,3,4,2,2,1,0
+E3,13/12/2025,Tranmere,Crewe,1,4,A,R Joyce,18,9,5,5,8,2,4,2,0,0
+E3,13/12/2025,Walsall,Shrewsbury,1,1,D,I Searle,12,10,4,4,5,5,1,4,0,0
+E3,19/12/2025,Barrow,Cheltenham,1,2,A,T Parsons,18,16,5,4,11,4,0,0,0,0
+E3,19/12/2025,Cambridge,Accrington,2,0,H,R Watkins,8,8,4,2,7,6,1,0,0,0
+E3,19/12/2025,Crewe,Bristol Rvs,1,1,D,M Barlow,10,15,3,3,3,3,2,3,1,0
+E3,20/12/2025,Bromley,Grimsby,2,0,H,J Durkin,9,9,6,2,2,7,2,3,0,0
+E3,20/12/2025,Notts County,Walsall,0,0,D,S Copeland,14,1,3,1,6,1,1,2,0,0
+E3,20/12/2025,Barnet,Salford,1,3,A,A Farmer,16,9,7,5,3,4,0,2,0,0
+E3,20/12/2025,Colchester,Newport County,4,1,H,H Wager,16,7,7,2,2,2,1,2,0,0
+E3,20/12/2025,Fleetwood Town,Gillingham,2,1,H,S Parkinson,11,10,6,1,10,3,3,2,0,0
+E3,20/12/2025,Harrogate,Milton Keynes Dons,0,4,A,D Bourne,7,20,2,9,2,3,2,0,0,0
+E3,20/12/2025,Oldham,Tranmere,3,1,H,M Coy,16,17,7,5,5,3,3,1,1,0
+E3,20/12/2025,Shrewsbury,Chesterfield,0,1,A,P Howard,16,9,2,3,4,3,0,3,0,0
+E3,20/12/2025,Swindon,Crawley Town,1,0,H,L Doughty,6,17,2,4,1,12,1,3,0,0
+E3,26/12/2025,Accrington,Barrow,2,1,H,E Duckworth,18,16,7,6,4,5,0,2,0,0
+E3,26/12/2025,Bristol Rvs,Bromley,2,3,A,J Miles,9,16,3,6,4,2,2,1,1,0
+E3,26/12/2025,Cheltenham,Shrewsbury,3,1,H,R Eley,16,7,6,3,4,5,2,3,0,0
+E3,26/12/2025,Chesterfield,Notts County,2,0,H,B Speedie,10,6,3,0,3,5,3,3,0,0
+E3,26/12/2025,Crawley Town,Colchester,1,1,D,A Young,7,7,4,3,4,6,2,2,0,0
+E3,26/12/2025,Gillingham,Cambridge,1,1,D,N Hair,17,4,6,1,6,5,1,0,0,0
+E3,26/12/2025,Grimsby,Oldham,0,0,D,R Joyce,8,12,3,7,11,2,1,2,0,0
+E3,26/12/2025,Milton Keynes Dons,Swindon,1,0,H,B Atkinson,15,11,5,3,5,8,1,2,0,0
+E3,26/12/2025,Newport County,Barnet,0,0,D,S Parkinson,9,15,3,2,1,7,1,0,0,0
+E3,26/12/2025,Salford,Harrogate,1,0,H,J O'Connor,24,9,9,2,7,3,1,1,0,0
+E3,26/12/2025,Tranmere,Fleetwood Town,1,0,H,D Baines,15,20,5,6,6,7,5,2,0,0
+E3,26/12/2025,Walsall,Crewe,1,0,H,S Mather,13,6,5,2,2,10,1,2,0,0
+E3,29/12/2025,Newport County,Crewe,2,0,H,A Byrne,19,14,8,3,6,4,1,3,0,0
+E3,29/12/2025,Accrington,Harrogate,1,0,H,D Brown,25,7,8,2,8,3,1,0,0,1
+E3,29/12/2025,Bristol Rvs,Barnet,0,2,A,D Bourne,7,10,3,3,3,5,3,2,0,0
+E3,29/12/2025,Cheltenham,Swindon,0,2,A,I Searle,8,12,0,8,7,4,0,2,0,0
+E3,29/12/2025,Chesterfield,Cambridge,0,1,A,S Jackson,14,6,1,1,5,5,1,4,0,0
+E3,29/12/2025,Crawley Town,Bromley,1,3,A,B Toner,11,15,4,5,1,8,1,1,0,0
+E3,29/12/2025,Gillingham,Colchester,1,1,D,M Russell,16,15,4,5,6,5,1,1,0,0
+E3,29/12/2025,Grimsby,Shrewsbury,1,0,H,S Copeland,16,6,5,1,6,2,2,2,0,0
+E3,29/12/2025,Milton Keynes Dons,Notts County,1,1,D,L Swabey,10,13,3,3,1,5,2,3,0,0
+E3,29/12/2025,Salford,Fleetwood Town,0,0,D,M Woods,16,14,3,5,6,4,2,2,0,0
+E3,29/12/2025,Tranmere,Barrow,1,3,A,E Swallow,25,16,8,7,7,3,2,2,0,1
+E3,29/12/2025,Walsall,Oldham,1,2,A,O Mackey,11,18,4,6,4,7,2,2,0,0
+E3,01/01/2026,Barnet,Crawley Town,2,1,H,R Martin,19,19,7,7,13,5,1,2,0,0
+E3,01/01/2026,Barrow,Salford,1,2,A,A Herczeg,9,13,4,5,5,3,2,1,0,0
+E3,01/01/2026,Bromley,Newport County,2,1,H,K Dowle,14,7,6,3,6,3,2,1,0,0
+E3,01/01/2026,Cambridge,Walsall,2,0,H,W Cartmel,8,10,3,3,2,6,0,1,0,0
+E3,01/01/2026,Colchester,Milton Keynes Dons,1,0,H,S Parkinson,10,10,3,4,6,3,1,2,0,0
+E3,01/01/2026,Crewe,Cheltenham,4,1,H,D Baines,15,13,6,3,6,5,0,1,0,0
+E3,01/01/2026,Fleetwood Town,Grimsby,0,1,A,E Bell,4,8,3,2,4,2,3,2,0,0
+E3,01/01/2026,Harrogate,Tranmere,0,2,A,S Stockbridge,17,18,2,7,10,4,2,1,0,0
+E3,01/01/2026,Notts County,Accrington,0,1,A,Z Kennard-Kettle,8,8,4,4,8,5,5,4,0,0
+E3,01/01/2026,Oldham,Chesterfield,1,1,D,S Allison,11,9,3,5,6,4,3,0,0,1
+E3,01/01/2026,Shrewsbury,Bristol Rvs,0,3,A,R Massey-Ellis,11,10,2,5,8,3,2,1,0,0
+E3,01/01/2026,Swindon,Gillingham,2,0,H,J Durkin,12,16,2,4,8,8,4,3,0,0
+E3,04/01/2026,Cheltenham,Crawley Town,3,0,H,C Hicks,12,9,7,2,8,2,1,2,0,0
+E3,04/01/2026,Milton Keynes Dons,Chesterfield,2,2,D,A Miller,10,10,3,3,4,6,4,2,0,0
+E3,10/01/2026,Crewe,Harrogate,1,1,D,C Breakspear,21,10,4,4,7,3,2,1,0,0
+E3,10/01/2026,Tranmere,Bromley,0,2,A,M Woods,16,7,4,4,4,4,2,3,0,0
+E3,17/01/2026,Chesterfield,Bromley,0,0,D,A Chilowicz,9,11,2,5,10,8,2,0,0,0
+E3,17/01/2026,Tranmere,Walsall,1,3,A,D Drysdale,11,8,2,4,3,10,1,2,0,0
+E3,17/01/2026,Accrington,Milton Keynes Dons,0,2,A,R Martin,13,11,4,2,2,3,2,2,0,0
+E3,17/01/2026,Bristol Rvs,Colchester,0,1,A,B Toner,5,10,1,2,4,5,4,2,0,0
+E3,17/01/2026,Crawley Town,Notts County,1,2,A,M Russell,9,12,3,6,5,7,1,2,1,0
+E3,17/01/2026,Crewe,Barrow,3,1,H,S Stockbridge,7,13,3,6,3,8,4,3,0,0
+E3,17/01/2026,Fleetwood Town,Cambridge,1,2,A,C Hicks,9,12,4,5,2,5,3,0,0,0
+E3,17/01/2026,Gillingham,Newport County,3,2,H,C Brook,19,22,6,7,4,5,3,2,0,0
+E3,17/01/2026,Grimsby,Barnet,1,0,H,J O'Connor,14,14,5,3,5,7,1,1,0,1
+E3,17/01/2026,Oldham,Cheltenham,2,1,H,N Hair,12,10,4,7,5,6,4,1,0,0
+E3,17/01/2026,Shrewsbury,Harrogate,1,0,H,P Wright,22,11,8,1,8,4,3,5,0,1
+E3,17/01/2026,Swindon,Salford,2,3,A,C Breakspear,14,9,6,4,6,4,2,4,0,0
+E3,24/01/2026,Barnet,Oldham,3,2,H,D Drysdale,5,9,4,5,1,6,3,1,1,0
+E3,24/01/2026,Notts County,Crewe,1,0,H,I Searle,16,9,4,0,7,5,2,2,0,0
+E3,24/01/2026,Barrow,Crawley Town,0,1,A,D Webb,11,9,2,3,11,1,2,0,0,0
+E3,24/01/2026,Bromley,Swindon,2,1,H,J Oldham,20,12,7,5,8,4,2,0,0,0
+E3,24/01/2026,Cambridge,Tranmere,4,2,H,R Martin,15,9,6,5,7,1,2,3,0,0
+E3,24/01/2026,Cheltenham,Grimsby,0,2,A,H Wager,11,9,2,5,7,2,2,3,0,0
+E3,24/01/2026,Colchester,Fleetwood Town,2,1,H,C Breakspear,9,11,3,2,4,5,3,2,0,0
+E3,24/01/2026,Harrogate,Gillingham,0,3,A,Z Kennard-Kettle,13,17,4,9,3,3,1,1,0,0
+E3,24/01/2026,Milton Keynes Dons,Shrewsbury,5,1,H,A Dale,13,11,8,3,1,1,1,4,0,0
+E3,24/01/2026,Newport County,Chesterfield,2,1,H,D Brown,8,6,4,3,2,8,3,0,0,0
+E3,24/01/2026,Salford,Bristol Rvs,1,0,H,S Mather,12,6,5,2,9,4,2,0,0,0
+E3,24/01/2026,Walsall,Accrington,0,0,D,E Swallow,9,11,2,3,5,5,5,3,0,0
+E3,27/01/2026,Newport County,Accrington,1,4,A,J Durkin,11,13,5,6,3,2,2,5,1,0
+E3,27/01/2026,Barnet,Tranmere,1,0,H,C Brook,21,5,6,2,10,2,2,3,0,0
+E3,27/01/2026,Bromley,Crewe,2,2,D,A Farmer,10,16,5,4,4,3,2,3,0,0
+E3,27/01/2026,Cambridge,Shrewsbury,1,0,H,A Byrne,10,2,7,0,2,3,1,1,0,0
+E3,27/01/2026,Colchester,Grimsby,0,1,A,B Atkinson,25,13,4,3,8,5,3,1,0,1
+E3,27/01/2026,Harrogate,Fleetwood Town,1,2,A,O Mackey,18,15,4,5,6,5,2,3,0,0
+E3,27/01/2026,Milton Keynes Dons,Bristol Rvs,1,0,H,C Hicks,12,14,3,3,4,3,3,3,0,0
+E3,27/01/2026,Notts County,Swindon,2,1,H,D Webb,15,9,4,4,7,3,0,0,0,0
+E3,27/01/2026,Salford,Chesterfield,0,1,A,O Yates,17,7,2,1,8,2,2,1,0,0
+E3,27/01/2026,Walsall,Crawley Town,0,0,D,S Oldham,8,22,1,5,1,12,3,5,0,0
+E3,31/01/2026,Bristol Rvs,Newport County,3,0,H,W Finnie,18,5,7,0,7,3,1,2,0,0
+E3,31/01/2026,Grimsby,Milton Keynes Dons,2,2,D,K Dowle,12,8,3,2,9,6,1,2,0,0
+E3,31/01/2026,Accrington,Cheltenham,3,1,H,S Parkinson,16,13,8,4,10,8,1,2,0,0
+E3,31/01/2026,Chesterfield,Walsall,2,2,D,C Breakspear,14,12,8,2,7,3,0,0,0,0
+E3,31/01/2026,Crawley Town,Harrogate,2,0,H,T Reeves,13,13,5,4,8,5,2,0,0,0
+E3,31/01/2026,Crewe,Colchester,1,0,H,E Bell,3,18,2,3,2,7,0,3,0,0
+E3,31/01/2026,Fleetwood Town,Notts County,1,2,A,R Joyce,10,8,2,3,2,8,2,4,0,0
+E3,31/01/2026,Gillingham,Bromley,1,4,A,A Young,20,13,11,6,8,0,1,3,0,0
+E3,31/01/2026,Oldham,Cambridge,0,3,A,R Ricardo,5,8,1,6,1,0,2,2,0,0
+E3,31/01/2026,Shrewsbury,Barnet,0,0,D,N Hair,9,18,1,7,3,6,3,1,0,0
+E3,31/01/2026,Swindon,Barrow,3,1,H,O Yates,14,15,7,4,8,9,1,1,0,0
+E3,31/01/2026,Tranmere,Salford,0,2,A,R Eley,17,12,7,4,9,4,2,0,0,0
+E3,03/02/2026,Barnet,Crewe,1,1,D,P Wright,15,8,3,4,8,2,0,3,0,0
+E3,03/02/2026,Bristol Rvs,Walsall,2,0,H,A Chilowicz,10,14,6,3,5,5,1,1,0,0
+E3,03/02/2026,Harrogate,Swindon,0,1,A,R Martin,21,18,4,8,7,9,1,1,0,0
+E3,03/02/2026,Notts County,Gillingham,1,0,H,A Byrne,14,12,4,4,4,3,1,3,0,0
+E3,05/02/2026,Accrington,Salford,1,0,H,D Drysdale,13,15,5,6,2,5,1,1,0,0
+E3,07/02/2026,Crawley Town,Crewe,0,1,A,B Speedie,9,17,3,6,3,7,2,0,0,0
+E3,07/02/2026,Swindon,Oldham,3,0,H,D Rock,10,13,6,5,4,3,3,2,0,0
+E3,07/02/2026,Bristol Rvs,Chesterfield,2,3,A,M Russell,13,15,2,8,6,6,3,2,0,0
+E3,07/02/2026,Cheltenham,Milton Keynes Dons,2,3,A,C Brook,14,19,2,9,7,8,1,4,0,0
+E3,07/02/2026,Colchester,Shrewsbury,2,0,H,J Oldham,6,15,4,4,0,2,4,2,0,0
+E3,07/02/2026,Fleetwood Town,Bromley,1,2,A,N Hair,11,11,4,4,2,2,2,2,0,0
+E3,07/02/2026,Gillingham,Tranmere,2,1,H,C Hicks,15,18,5,6,8,8,0,0,0,0
+E3,07/02/2026,Harrogate,Cambridge,2,1,H,E Duckworth,10,14,6,1,1,4,4,0,0,0
+E3,07/02/2026,Newport County,Grimsby,0,0,D,D Bourne,10,13,5,2,8,12,1,2,0,0
+E3,07/02/2026,Notts County,Barrow,2,1,H,M Barlow,13,7,5,4,7,4,1,3,0,0
+E3,07/02/2026,Walsall,Barnet,1,3,A,P Marsden,8,15,3,9,1,9,5,1,0,0
+E3,10/02/2026,Crawley Town,Cambridge,0,3,A,A Chilowicz,7,15,1,5,2,9,3,0,0,0
+E3,10/02/2026,Shrewsbury,Barrow,2,1,H,M Corlett,13,11,5,2,5,4,2,1,0,0
+E3,11/02/2026,Grimsby,Accrington,1,0,H,A Byrne,29,10,8,4,8,4,1,2,0,1
+E3,11/02/2026,Swindon,Newport County,2,0,H,D Drysdale,7,8,2,2,9,0,0,0,0,0
+E3,14/02/2026,Barnet,Cheltenham,0,0,D,S Mulhall,13,5,2,1,9,0,4,1,0,1
+E3,14/02/2026,Barrow,Colchester,1,0,H,P Wright,5,9,2,2,2,10,2,3,0,0
+E3,14/02/2026,Bromley,Notts County,1,1,D,D Drysdale,11,8,1,2,3,7,0,1,0,1
+E3,14/02/2026,Cambridge,Bristol Rvs,3,1,H,T Parsons,10,9,5,5,6,2,1,4,0,0
+E3,14/02/2026,Chesterfield,Harrogate,1,1,D,A Farmer,15,11,4,4,3,6,1,2,1,0
+E3,14/02/2026,Crewe,Gillingham,1,0,H,M Coy,7,20,2,5,2,8,0,1,0,0
+E3,14/02/2026,Milton Keynes Dons,Newport County,1,0,H,H Blair,20,3,9,0,6,2,1,2,0,0
+E3,14/02/2026,Oldham,Fleetwood Town,1,1,D,A Dale,12,14,3,3,7,7,0,2,0,0
+E3,14/02/2026,Shrewsbury,Swindon,3,1,H,H Wager,19,10,4,5,5,4,3,3,0,0
+E3,14/02/2026,Tranmere,Crawley Town,2,0,H,A Humphries,9,16,3,4,5,15,4,1,0,0
+E3,17/02/2026,Barnet,Swindon,1,2,A,C Hicks,8,8,2,4,3,1,1,1,0,0
+E3,17/02/2026,Barrow,Harrogate,0,1,A,S Copeland,14,7,2,2,1,6,1,2,0,0
+E3,17/02/2026,Bromley,Cheltenham,1,1,D,E Swallow,17,16,5,6,7,3,3,2,0,0
+E3,17/02/2026,Cambridge,Colchester,1,1,D,D Brown,14,9,2,3,5,3,2,2,0,0
+E3,17/02/2026,Chesterfield,Gillingham,1,0,H,W Finnie,19,14,5,2,8,7,0,3,0,0
+E3,17/02/2026,Crewe,Fleetwood Town,0,1,A,R Martin,7,17,0,5,3,5,0,3,0,0
+E3,17/02/2026,Milton Keynes Dons,Crawley Town,0,0,D,I Searle,13,11,4,4,9,2,1,3,0,0
+E3,17/02/2026,Oldham,Bristol Rvs,2,0,H,S Oldham,7,18,6,4,2,6,3,4,0,0
+E3,17/02/2026,Salford,Newport County,1,3,A,D Rock,19,6,2,3,9,1,4,5,0,0
+E3,17/02/2026,Shrewsbury,Notts County,1,0,H,W Davis,10,13,5,6,6,7,0,4,0,0
+E3,17/02/2026,Tranmere,Accrington,0,1,A,E Duckworth,18,13,2,6,7,1,1,3,0,2
+E3,18/02/2026,Grimsby,Walsall,2,2,D,T Parsons,17,7,8,4,10,6,1,2,0,1
+E3,21/02/2026,Fleetwood Town,Barrow,3,2,H,E Bell,11,5,6,3,4,3,2,3,0,0
+E3,21/02/2026,Swindon,Crewe,1,2,A,K Dowle,21,7,3,2,7,6,1,1,0,0
+E3,21/02/2026,Accrington,Shrewsbury,0,2,A,R Joyce,12,10,5,3,6,3,3,0,0,0
+E3,21/02/2026,Bristol Rvs,Grimsby,3,1,H,O Yates,18,9,3,6,5,4,3,0,0,0
+E3,21/02/2026,Cheltenham,Salford,3,2,H,A Byrne,13,6,5,4,7,3,1,5,0,1
+E3,21/02/2026,Colchester,Barnet,4,1,H,A Chilowicz,14,12,8,3,2,5,2,3,0,0
+E3,21/02/2026,Crawley Town,Chesterfield,1,1,D,P Howard,18,15,4,6,4,4,4,2,0,0
+E3,21/02/2026,Gillingham,Oldham,0,3,A,J Oldham,15,11,6,8,10,2,2,2,0,0
+E3,21/02/2026,Harrogate,Bromley,0,0,D,S Oldham,25,6,7,0,6,4,1,2,0,0
+E3,21/02/2026,Newport County,Cambridge,0,2,A,L Sandoe,6,14,1,4,2,9,2,2,0,0
+E3,21/02/2026,Notts County,Tranmere,5,0,H,H Wager,17,5,8,1,5,2,1,2,0,0
+E3,23/02/2026,Walsall,Milton Keynes Dons,0,2,A,P Wright,7,7,3,3,2,8,2,3,0,0
+E3,24/02/2026,Accrington,Barnet,0,1,A,M Barlow,3,21,1,4,2,3,1,0,0,0
+E3,24/02/2026,Salford,Shrewsbury,1,2,A,A Humphries,13,12,4,6,2,2,1,1,0,0
+E3,27/02/2026,Harrogate,Cheltenham,1,1,D,O Yates,21,11,5,1,9,5,0,2,0,0
+E3,28/02/2026,Cambridge,Milton Keynes Dons,1,1,D,D Bourne,7,9,3,4,3,2,1,2,0,0
+E3,28/02/2026,Shrewsbury,Walsall,1,2,A,R Eley,13,11,4,4,8,2,1,1,1,0
+E3,28/02/2026,Swindon,Bristol Rvs,1,1,D,R Ricardo,16,10,6,3,13,1,1,4,0,0
+E3,28/02/2026,Barnet,Chesterfield,1,0,H,W Davis,10,13,1,2,4,4,0,0,0,0
+E3,28/02/2026,Barrow,Gillingham,0,1,A,R Joyce,5,14,0,3,3,8,0,0,0,0
+E3,28/02/2026,Bromley,Accrington,2,1,H,A Humphries,17,12,7,4,5,5,1,1,0,1
+E3,28/02/2026,Colchester,Salford,0,1,A,R Martin,8,15,2,4,4,5,3,2,0,0
+E3,28/02/2026,Crewe,Tranmere,2,1,H,H Blair,17,6,5,2,5,1,1,3,0,0
+E3,28/02/2026,Fleetwood Town,Newport County,0,0,D,S Jackson,25,5,7,0,8,2,1,1,0,0
+E3,28/02/2026,Notts County,Grimsby,0,1,A,D Brown,14,12,5,4,7,6,3,3,1,0
+E3,28/02/2026,Oldham,Crawley Town,2,0,H,D Baines,18,8,11,2,8,3,4,1,0,0
+E3,03/03/2026,Bromley,Oldham,0,0,D,R Martin,14,9,3,3,3,7,3,1,0,0
+E3,03/03/2026,Chesterfield,Colchester,3,0,H,S Mather,13,4,6,2,4,4,2,5,0,0
+E3,03/03/2026,Grimsby,Salford,3,1,H,R Joyce,8,13,6,2,4,4,2,4,0,0
+E3,03/03/2026,Newport County,Tranmere,3,1,H,I Searle,18,7,6,3,7,5,2,2,0,1
+E3,03/03/2026,Walsall,Fleetwood Town,0,1,A,S Copeland,18,6,4,1,5,5,0,2,0,0
+E3,06/03/2026,Cheltenham,Barrow,2,2,D,K Dowle,16,11,5,8,1,3,1,2,0,0
+E3,07/03/2026,Grimsby,Bromley,1,1,D,S Stockbridge,15,7,8,5,6,5,0,2,0,0
+E3,07/03/2026,Salford,Barnet,2,0,H,R Madley,11,8,6,1,4,8,2,0,0,0
+E3,07/03/2026,Accrington,Cambridge,1,1,D,J O'Connor,5,14,1,3,0,12,2,0,0,0
+E3,07/03/2026,Bristol Rvs,Crewe,2,1,H,E Duckworth,14,14,2,3,7,7,3,4,0,0
+E3,07/03/2026,Chesterfield,Shrewsbury,2,3,A,A Dale,23,14,8,6,8,1,1,2,0,0
+E3,07/03/2026,Crawley Town,Swindon,2,2,D,S Mather,18,8,8,6,10,4,1,1,0,0
+E3,07/03/2026,Gillingham,Fleetwood Town,1,1,D,L Sandoe,6,14,3,5,1,3,2,1,0,0
+E3,07/03/2026,Milton Keynes Dons,Harrogate,4,1,H,A Chilowicz,16,15,9,4,7,2,1,0,0,0
+E3,07/03/2026,Newport County,Colchester,1,2,A,S Copeland,12,16,3,7,8,2,0,0,0,0
+E3,07/03/2026,Tranmere,Oldham,1,3,A,S Mulhall,13,9,1,5,2,3,2,1,0,0
+E3,07/03/2026,Walsall,Notts County,1,2,A,S Jackson,12,12,1,7,5,2,3,4,0,0
+E3,10/03/2026,Barrow,Bristol Rvs,0,2,A,T Reeves,9,9,3,5,2,6,1,0,0,0
+E3,10/03/2026,Fleetwood Town,Cheltenham,2,2,D,D Rock,14,8,3,4,8,2,2,3,0,0
+E3,10/03/2026,Gillingham,Milton Keynes Dons,1,5,A,H Wager,13,12,5,7,3,5,3,1,0,0
+E3,10/03/2026,Salford,Walsall,1,0,H,M Woods,5,7,2,1,11,2,1,1,0,0
+E3,13/03/2026,Colchester,Crawley Town,0,0,D,W Finnie,13,10,3,2,6,6,0,6,0,0
+E3,14/03/2026,Harrogate,Salford,0,1,A,J Linington,9,15,1,6,7,4,0,2,0,0
+E3,14/03/2026,Notts County,Chesterfield,2,3,A,M Corlett,5,20,3,5,2,5,3,4,1,0
+E3,14/03/2026,Barnet,Newport County,1,2,A,O Mackey,12,10,4,4,5,6,1,2,0,0
+E3,14/03/2026,Barrow,Accrington,0,0,D,M Coy,12,9,2,1,7,5,2,3,0,0
+E3,14/03/2026,Bromley,Bristol Rvs,1,0,H,E Bell,12,12,3,3,9,1,1,0,0,1
+E3,14/03/2026,Cambridge,Gillingham,5,0,H,M Barlow,18,6,6,0,8,1,0,3,0,0
+E3,14/03/2026,Crewe,Walsall,0,3,A,S Parkinson,8,15,2,8,4,1,2,3,0,0
+E3,14/03/2026,Fleetwood Town,Tranmere,0,0,D,E Heaslip,18,3,2,2,9,3,0,3,0,0
+E3,14/03/2026,Oldham,Grimsby,1,0,H,E Swallow,8,7,1,1,3,4,2,2,0,0
+E3,14/03/2026,Shrewsbury,Cheltenham,0,2,A,L Sandoe,8,8,2,3,1,2,2,3,0,0
+E3,14/03/2026,Swindon,Milton Keynes Dons,1,2,A,J O'Connor,12,11,5,3,5,6,2,2,0,0
+E3,17/03/2026,Newport County,Bromley,0,1,A,P Howard,18,8,5,3,9,4,1,3,0,0
+E3,17/03/2026,Accrington,Notts County,0,4,A,O Yates,10,19,3,9,3,12,1,1,0,0
+E3,17/03/2026,Bristol Rvs,Shrewsbury,1,0,H,D Rock,8,5,2,1,3,0,1,1,0,0
+E3,17/03/2026,Cheltenham,Crewe,1,1,D,S Copeland,16,15,4,3,4,3,3,1,0,0
+E3,17/03/2026,Chesterfield,Oldham,0,3,A,R Joyce,11,14,1,6,13,5,1,1,0,0
+E3,17/03/2026,Crawley Town,Barnet,1,1,D,H Wager,14,10,4,3,5,10,2,6,0,0
+E3,17/03/2026,Gillingham,Swindon,0,2,A,E Heaslip,20,6,3,2,9,2,1,3,0,0
+E3,17/03/2026,Grimsby,Fleetwood Town,1,0,H,W Cartmel,19,5,5,1,10,1,1,5,0,0
+E3,17/03/2026,Salford,Barrow,3,1,H,I Searle,12,12,6,4,2,5,1,1,0,0
+E3,17/03/2026,Tranmere,Harrogate,0,3,A,K Dowle,9,10,2,6,5,5,3,1,0,0
+E3,17/03/2026,Walsall,Cambridge,0,0,D,S Mather,10,7,1,0,6,4,0,2,0,0
+E3,18/03/2026,Milton Keynes Dons,Colchester,1,0,H,S Mulhall,17,8,3,0,3,4,2,4,0,0
+E3,21/03/2026,Cambridge,Salford,1,0,H,A Dale,12,9,7,3,5,3,2,4,0,0
+E3,21/03/2026,Milton Keynes Dons,Barnet,1,3,A,D Baines,11,10,5,6,4,6,1,2,0,0
+E3,21/03/2026,Accrington,Chesterfield,0,1,A,H Wager,14,13,6,3,4,7,2,1,0,0
+E3,21/03/2026,Bromley,Colchester,1,0,H,O Yates,19,18,6,5,5,7,2,3,0,0
+E3,21/03/2026,Fleetwood Town,Crawley Town,1,0,H,M Woods,11,10,5,3,4,10,2,0,0,0
+E3,21/03/2026,Gillingham,Bristol Rvs,1,2,A,C Breakspear,9,18,3,8,4,5,2,3,1,0
+E3,21/03/2026,Grimsby,Barrow,5,0,H,B Speedie,15,10,7,4,4,6,0,0,0,0
+E3,21/03/2026,Notts County,Cheltenham,5,2,H,E Bell,17,7,7,3,7,3,2,3,0,1
+E3,21/03/2026,Oldham,Harrogate,1,0,H,S Stockbridge,12,13,4,4,3,6,2,2,0,0
+E3,21/03/2026,Shrewsbury,Crewe,0,4,A,J O'Connor,13,16,2,9,5,6,0,3,0,0
+E3,21/03/2026,Tranmere,Swindon,0,1,A,T Parsons,12,13,7,6,5,9,1,0,0,0
+E3,21/03/2026,Walsall,Newport County,2,1,H,R Joyce,18,10,3,3,7,5,4,3,0,0
+E3,24/03/2026,Oldham,Notts County,3,0,H,A Humphries,12,4,7,2,7,1,0,2,0,1
+E3,28/03/2026,Harrogate,Notts County,0,2,A,W Finnie,8,15,2,6,3,7,1,0,0,0
+E3,28/03/2026,Barnet,Cambridge,1,0,H,M Woods,7,8,1,1,6,4,0,0,0,0
+E3,28/03/2026,Barrow,Bromley,2,1,H,R Madley,15,8,4,3,6,4,3,3,0,0
+E3,28/03/2026,Bristol Rvs,Accrington,2,0,H,B Speedie,11,9,3,2,5,7,2,3,0,0
+E3,28/03/2026,Colchester,Walsall,1,1,D,C Brook,16,13,5,7,9,8,2,0,0,0
+E3,28/03/2026,Crawley Town,Gillingham,2,0,H,E Duckworth,8,10,5,2,2,7,1,3,0,0
+E3,28/03/2026,Crewe,Oldham,2,1,H,S Mather,18,23,7,4,6,5,4,0,0,0
+E3,28/03/2026,Newport County,Shrewsbury,1,0,H,E Bell,7,3,2,1,6,4,2,3,0,0
+E3,28/03/2026,Salford,Milton Keynes Dons,1,0,H,T Parsons,12,11,4,3,5,3,1,2,0,1
+E3,28/03/2026,Swindon,Fleetwood Town,1,1,D,M Barlow,9,15,3,4,6,9,3,4,0,0
+E3,02/04/2026,Cambridge,Swindon,1,1,D,M Corlett,20,4,6,1,11,5,0,2,0,0
+E3,03/04/2026,Accrington,Crewe,2,0,H,O Mackey,14,4,3,1,4,7,3,1,0,0
+E3,03/04/2026,Barnet,Bromley,2,2,D,D Rock,17,16,6,7,6,3,1,4,1,0
+E3,03/04/2026,Bristol Rvs,Fleetwood Town,1,0,H,D Drysdale,11,14,2,2,5,4,4,4,0,0
+E3,03/04/2026,Chesterfield,Cheltenham,1,0,H,J Durkin,13,6,3,1,6,1,1,1,0,0
+E3,03/04/2026,Colchester,Oldham,1,3,A,S Jackson,15,9,3,4,7,2,1,2,0,0
+E3,03/04/2026,Grimsby,Harrogate,1,3,A,A Humphries,19,6,6,3,8,2,1,3,0,0
+E3,03/04/2026,Milton Keynes Dons,Barrow,0,0,D,M Woods,16,5,5,0,6,1,2,3,0,0
+E3,03/04/2026,Newport County,Crawley Town,0,2,A,L Smith,10,13,2,5,7,2,3,3,0,0
+E3,03/04/2026,Salford,Notts County,2,1,H,S Stockbridge,17,12,7,1,7,1,1,1,0,0
+E3,03/04/2026,Shrewsbury,Tranmere,1,0,H,O Yates,20,6,5,1,5,5,0,1,0,0
+E3,03/04/2026,Walsall,Gillingham,2,2,D,W Davis,11,12,5,4,5,3,0,2,0,0
+E3,06/04/2026,Barrow,Chesterfield,0,1,A,D Drysdale,7,13,1,3,1,12,2,2,0,0
+E3,06/04/2026,Cheltenham,Cambridge,1,1,D,J Oldham,3,11,0,4,3,6,0,1,0,0
+E3,06/04/2026,Crawley Town,Grimsby,0,2,A,R Madley,7,16,0,5,3,9,1,1,1,0
+E3,06/04/2026,Crewe,Salford,1,0,H,P Howard,19,15,4,2,4,3,1,1,0,0
+E3,06/04/2026,Fleetwood Town,Barnet,2,5,A,D Bourne,13,16,5,9,9,6,2,3,1,0
+E3,06/04/2026,Gillingham,Accrington,2,0,H,G Laflin,11,8,5,0,6,2,3,4,0,2
+E3,06/04/2026,Harrogate,Bristol Rvs,2,3,A,S Parkinson,17,15,2,6,5,4,1,0,0,0
+E3,06/04/2026,Notts County,Newport County,3,1,H,E Duckworth,15,4,8,2,8,4,2,3,0,0
+E3,06/04/2026,Oldham,Milton Keynes Dons,1,1,D,S Copeland,13,12,4,2,8,2,0,2,0,0
+E3,06/04/2026,Swindon,Walsall,2,1,H,E Swallow,7,11,2,2,4,8,1,1,0,0
+E3,06/04/2026,Tranmere,Colchester,0,1,A,S Oldham,17,16,6,5,5,8,1,1,0,0

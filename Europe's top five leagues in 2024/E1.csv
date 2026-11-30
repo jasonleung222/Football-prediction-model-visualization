@@ -1,0 +1,553 @@
+Div,Date,HomeTeam,AwayTeam,FTHG,FTAG,FTR,Referee,HS,AS,HST,AST,HC,AC,HY,AY,HR,AR
+E1,09/08/2024,Blackburn,Derby,4,2,H,J Smith,11,12,7,4,1,9,1,3,0,0
+E1,09/08/2024,Preston,Sheffield United,0,2,A,R Madley,12,11,2,3,3,6,1,0,0,0
+E1,10/08/2024,Cardiff,Sunderland,0,2,A,A Davies,12,11,4,4,4,4,0,2,0,0
+E1,10/08/2024,Hull,Bristol City,1,1,D,K Stroud,11,15,5,3,2,8,0,2,0,0
+E1,10/08/2024,Leeds,Portsmouth,3,3,D,O Langford,22,5,10,4,12,0,2,4,0,0
+E1,10/08/2024,Middlesbrough,Swansea,1,0,H,S Allison,18,5,4,0,6,9,1,4,0,0
+E1,10/08/2024,Millwall,Watford,2,3,A,J Busby,16,10,4,5,5,5,2,3,0,0
+E1,10/08/2024,Oxford,Norwich,2,0,H,A Kitchen,12,10,4,2,5,5,1,3,0,0
+E1,10/08/2024,QPR,West Brom,1,3,A,D Webb,11,7,6,4,12,3,1,0,0,0
+E1,10/08/2024,Stoke,Coventry,1,0,H,G Ward,11,8,2,1,9,7,2,1,0,0
+E1,11/08/2024,Sheffield Weds,Plymouth,4,0,H,L Smith,31,5,11,1,15,1,1,1,0,0
+E1,12/08/2024,Luton,Burnley,1,4,A,M Donohue,10,11,3,6,5,4,2,3,0,0
+E1,16/08/2024,Coventry,Oxford,3,2,H,D Coote,26,7,10,2,14,1,0,2,0,0
+E1,17/08/2024,Derby,Middlesbrough,1,0,H,R Madley,3,20,2,4,3,8,3,1,0,0
+E1,17/08/2024,Portsmouth,Luton,0,0,D,J Busby,15,9,6,4,5,4,3,2,0,1
+E1,17/08/2024,West Brom,Leeds,0,0,D,S Allison,8,8,1,1,5,4,2,2,0,0
+E1,17/08/2024,Bristol City,Millwall,4,3,H,S Gill,11,15,6,4,5,4,1,2,0,0
+E1,17/08/2024,Burnley,Cardiff,5,0,H,M Salisbury,9,11,4,4,2,5,2,1,0,0
+E1,17/08/2024,Norwich,Blackburn,2,2,D,J Bell,14,7,4,3,6,5,2,3,0,0
+E1,17/08/2024,Plymouth,Hull,1,1,D,L Doughty,16,14,7,2,6,3,3,1,0,0
+E1,17/08/2024,Sheffield United,QPR,2,2,D,A Backhouse,14,14,3,3,4,9,2,2,0,1
+E1,17/08/2024,Swansea,Preston,3,0,H,S Martin,12,5,6,2,5,3,1,3,0,0
+E1,17/08/2024,Watford,Stoke,3,0,H,T Nield,24,7,8,3,2,4,2,2,0,0
+E1,18/08/2024,Sunderland,Sheffield Weds,4,0,H,D Whitestone,15,9,6,3,5,8,0,3,0,0
+E1,23/08/2024,Sheffield Weds,Leeds,0,2,A,S Hooper,8,13,2,5,3,2,2,3,0,0
+E1,24/08/2024,Bristol City,Coventry,1,1,D,A Kitchen,12,8,7,1,8,2,2,4,0,0
+E1,24/08/2024,Hull,Millwall,0,0,D,D Webb,14,13,4,5,5,7,2,2,0,0
+E1,24/08/2024,QPR,Plymouth,1,1,D,G Ward,30,6,10,1,11,1,2,3,0,2
+E1,24/08/2024,Blackburn,Oxford,2,1,H,L Smith,18,13,4,3,7,5,2,1,0,0
+E1,24/08/2024,Middlesbrough,Portsmouth,2,2,D,M Donohue,29,7,7,3,15,2,0,5,0,0
+E1,24/08/2024,Norwich,Sheffield United,1,1,D,J Smith,7,12,5,4,1,5,5,2,0,0
+E1,24/08/2024,Preston,Luton,1,0,H,D Whitestone,6,17,2,4,2,13,6,1,0,0
+E1,24/08/2024,Stoke,West Brom,1,2,A,J Bell,7,8,2,5,2,5,2,3,0,0
+E1,24/08/2024,Sunderland,Burnley,1,0,H,S Martin,14,4,3,1,3,1,2,3,1,0
+E1,24/08/2024,Watford,Derby,2,1,H,G Eltringham,12,8,3,3,4,2,2,3,0,0
+E1,25/08/2024,Swansea,Cardiff,1,1,D,O Langford,9,7,4,3,2,5,2,2,0,0
+E1,30/08/2024,Luton,QPR,1,2,A,R Madley,11,11,5,4,4,5,3,2,0,0
+E1,31/08/2024,Burnley,Blackburn,1,1,D,T Harrington,15,10,3,3,9,0,4,5,0,1
+E1,31/08/2024,Cardiff,Middlesbrough,0,2,A,D Webb,12,10,3,5,4,6,2,1,0,0
+E1,31/08/2024,Coventry,Norwich,0,1,A,A Davies,14,9,5,1,6,3,4,3,0,0
+E1,31/08/2024,Derby,Bristol City,3,0,H,T Nield,19,13,7,5,6,9,1,0,0,0
+E1,31/08/2024,Leeds,Hull,2,0,H,G Ward,16,9,5,2,8,7,2,1,0,0
+E1,31/08/2024,Millwall,Sheffield Weds,3,0,H,L Doughty,18,4,4,1,6,6,2,1,0,0
+E1,31/08/2024,Oxford,Preston,3,1,H,K Stroud,10,10,5,4,2,5,2,2,0,1
+E1,31/08/2024,Plymouth,Stoke,0,1,A,O Langford,15,15,7,7,10,4,1,3,0,0
+E1,31/08/2024,Portsmouth,Sunderland,1,3,A,S Allison,6,11,2,4,5,5,3,1,0,0
+E1,31/08/2024,West Brom,Swansea,1,0,H,A Backhouse,18,6,5,2,6,7,4,1,0,0
+E1,01/09/2024,Sheffield United,Watford,1,0,H,A Kitchen,18,7,7,1,8,5,5,3,0,0
+E1,13/09/2024,Hull,Sheffield United,0,2,A,P Bankes,10,9,2,4,16,3,1,4,0,0
+E1,14/09/2024,Leeds,Burnley,0,1,A,J Bell,17,7,4,3,9,3,3,4,0,1
+E1,14/09/2024,Millwall,Luton,0,1,A,J Smith,11,10,3,6,6,4,2,3,0,0
+E1,14/09/2024,Oxford,Stoke,1,0,H,D Whitestone,14,9,8,1,4,6,0,1,0,0
+E1,14/09/2024,Blackburn,Bristol City,3,0,H,S Martin,9,8,3,2,6,6,0,4,0,0
+E1,14/09/2024,Derby,Cardiff,1,0,H,M Donohue,12,9,3,3,7,6,2,3,0,0
+E1,14/09/2024,Middlesbrough,Preston,1,1,D,T Nield,16,6,6,2,9,2,0,5,0,0
+E1,14/09/2024,Plymouth,Sunderland,3,2,H,J Brooks,13,17,6,7,3,5,4,4,0,0
+E1,14/09/2024,Sheffield Weds,QPR,1,1,D,O Langford,13,13,2,4,11,4,0,3,0,0
+E1,14/09/2024,Swansea,Norwich,1,0,H,J Busby,9,13,4,3,4,5,2,3,0,0
+E1,14/09/2024,Watford,Coventry,1,1,D,R Madley,18,17,6,5,6,10,2,2,0,0
+E1,15/09/2024,Portsmouth,West Brom,0,3,A,L Doughty,14,19,0,7,10,4,5,2,0,0
+E1,20/09/2024,Stoke,Hull,1,3,A,B Toner,14,13,2,3,2,5,3,2,0,0
+E1,21/09/2024,Norwich,Watford,4,1,H,A Backhouse,19,11,8,3,3,5,2,1,0,0
+E1,21/09/2024,QPR,Millwall,1,1,D,J Busby,7,16,2,5,5,10,2,1,0,0
+E1,21/09/2024,Sunderland,Middlesbrough,1,0,H,S Hooper,9,11,2,1,3,5,3,2,0,0
+E1,21/09/2024,Bristol City,Oxford,2,1,H,W Finnie,19,7,6,2,5,1,1,4,0,0
+E1,21/09/2024,Burnley,Portsmouth,2,1,H,D Webb,18,5,4,2,4,2,2,2,0,0
+E1,21/09/2024,Cardiff,Leeds,0,2,A,J Smith,3,15,2,7,0,4,2,2,1,0
+E1,21/09/2024,Coventry,Swansea,1,2,A,J Linington,20,11,7,4,6,3,2,3,0,0
+E1,21/09/2024,Luton,Sheffield Weds,2,1,H,G Ward,15,12,3,6,8,5,1,1,0,1
+E1,21/09/2024,Sheffield United,Derby,1,0,H,A Madley,18,3,5,0,11,2,3,2,0,0
+E1,21/09/2024,West Brom,Plymouth,1,0,H,A Kitchen,17,17,4,4,5,2,3,2,0,0
+E1,22/09/2024,Preston,Blackburn,0,0,D,M Donohue,7,6,5,3,4,4,4,4,1,1
+E1,27/09/2024,Plymouth,Luton,3,1,H,J Busby,19,16,6,2,3,15,1,4,0,0
+E1,28/09/2024,Blackburn,QPR,2,0,H,C Pawson,19,6,12,1,8,2,3,2,0,1
+E1,28/09/2024,Derby,Norwich,2,3,A,O Langford,16,10,5,5,9,5,3,2,0,0
+E1,28/09/2024,Sheffield Weds,West Brom,3,2,H,B Toner,12,12,5,3,5,4,5,3,0,0
+E1,28/09/2024,Hull,Cardiff,4,1,H,L Doughty,18,16,9,5,7,5,3,4,0,0
+E1,28/09/2024,Leeds,Coventry,3,0,H,G Ward,13,7,8,2,7,3,1,1,0,0
+E1,28/09/2024,Middlesbrough,Stoke,2,0,H,S Martin,26,7,9,1,7,2,4,7,0,0
+E1,28/09/2024,Millwall,Preston,3,1,H,D Bond,14,11,6,4,3,8,2,2,1,0
+E1,28/09/2024,Oxford,Burnley,0,0,D,J Linington,3,14,1,1,2,6,1,2,0,0
+E1,28/09/2024,Portsmouth,Sheffield United,0,0,D,M Donohue,9,12,2,4,15,9,2,2,0,0
+E1,28/09/2024,Watford,Sunderland,2,1,H,A Davies,13,17,5,5,4,6,2,1,0,0
+E1,29/09/2024,Swansea,Bristol City,1,1,D,A Kitchen,7,15,2,6,3,8,1,3,0,0
+E1,01/10/2024,Burnley,Plymouth,1,0,H,R Madley,11,7,3,0,7,1,1,0,0,0
+E1,01/10/2024,Cardiff,Millwall,1,0,H,G Ward,10,11,5,5,5,6,1,3,0,0
+E1,01/10/2024,Coventry,Blackburn,3,0,H,J Busby,18,10,8,3,5,1,1,3,0,0
+E1,01/10/2024,Luton,Oxford,2,2,D,J Bell,12,19,4,8,5,6,3,3,1,0
+E1,01/10/2024,Norwich,Leeds,1,1,D,S Martin,7,14,1,3,9,6,2,4,0,0
+E1,01/10/2024,QPR,Hull,1,3,A,T Kirk,21,15,7,6,5,6,1,3,0,0
+E1,01/10/2024,Sunderland,Derby,2,0,H,D Whitestone,9,13,3,5,1,8,2,2,0,0
+E1,01/10/2024,West Brom,Middlesbrough,0,1,A,D Webb,11,15,1,4,5,4,2,1,0,0
+E1,02/10/2024,Preston,Watford,3,0,H,A Kitchen,15,10,6,6,7,5,2,0,0,0
+E1,02/10/2024,Sheffield United,Swansea,1,0,H,L Doughty,15,7,3,1,5,5,3,2,0,0
+E1,02/10/2024,Stoke,Portsmouth,6,1,H,T Nield,20,9,8,2,3,5,2,1,0,0
+E1,02/10/2024,Bristol City,Sheffield Weds,0,0,D,A Backhouse,10,8,2,1,6,5,2,1,0,0
+E1,04/10/2024,Sunderland,Leeds,2,2,D,T Robinson,14,15,4,4,8,1,3,3,0,0
+E1,05/10/2024,Burnley,Preston,0,0,D,G Ward,9,9,1,2,2,3,3,4,0,0
+E1,05/10/2024,Norwich,Hull,4,0,H,T Nield,19,16,9,5,4,7,3,4,0,0
+E1,05/10/2024,Portsmouth,Oxford,1,1,D,L Smith,21,13,8,3,11,4,0,1,0,0
+E1,05/10/2024,Coventry,Sheffield Weds,1,2,A,D Whitestone,13,13,2,5,6,6,4,3,0,0
+E1,05/10/2024,Derby,QPR,2,0,H,D Webb,10,11,5,3,6,9,1,1,0,0
+E1,05/10/2024,Plymouth,Blackburn,2,1,H,J Linington,17,7,7,4,5,5,4,3,0,0
+E1,05/10/2024,Sheffield United,Luton,2,0,H,J Brooks,15,8,7,2,5,6,2,1,0,0
+E1,05/10/2024,Swansea,Stoke,0,0,D,A Davies,19,10,5,4,5,9,0,4,0,0
+E1,05/10/2024,Watford,Middlesbrough,2,1,H,M Donohue,9,11,4,5,7,5,3,1,0,0
+E1,05/10/2024,West Brom,Millwall,0,0,D,W Finnie,13,6,3,4,5,2,2,3,0,0
+E1,06/10/2024,Bristol City,Cardiff,1,1,D,R Madley,16,15,2,2,4,6,2,1,0,0
+E1,18/10/2024,Leeds,Sheffield United,2,0,H,L Smith,13,5,4,0,7,3,1,2,0,0
+E1,19/10/2024,Cardiff,Plymouth,5,0,H,A Kitchen,25,6,11,2,9,1,3,1,0,1
+E1,19/10/2024,Luton,Watford,3,0,H,S Martin,13,9,5,1,11,4,3,2,0,0
+E1,19/10/2024,Oxford,West Brom,1,1,D,L Doughty,12,14,3,3,5,8,3,1,0,0
+E1,19/10/2024,Preston,Coventry,1,0,H,J Smith,18,12,3,1,9,9,4,0,0,0
+E1,19/10/2024,Blackburn,Swansea,1,0,H,D Webb,8,14,3,2,3,8,1,2,0,0
+E1,19/10/2024,Middlesbrough,Bristol City,0,2,A,S Allison,20,9,2,3,7,0,5,3,0,0
+E1,19/10/2024,Millwall,Derby,1,1,D,S Attwell,16,5,6,1,9,5,2,0,0,0
+E1,19/10/2024,QPR,Portsmouth,1,2,A,J Linington,15,11,8,3,3,5,1,3,0,0
+E1,19/10/2024,Sheffield Weds,Burnley,0,2,A,M Salisbury,13,14,3,6,10,3,1,2,0,0
+E1,19/10/2024,Stoke,Norwich,1,1,D,A Backhouse,14,12,5,4,8,7,0,1,0,0
+E1,20/10/2024,Hull,Sunderland,0,1,A,R Madley,8,10,0,2,4,4,1,1,0,0
+E1,22/10/2024,Cardiff,Portsmouth,2,0,H,O Langford,24,8,10,2,12,5,2,2,0,0
+E1,22/10/2024,Leeds,Watford,2,1,H,A Backhouse,24,9,7,3,10,4,2,1,0,0
+E1,22/10/2024,Oxford,Derby,1,1,D,G Ward,11,17,3,4,1,6,1,5,0,0
+E1,22/10/2024,Preston,Norwich,2,2,D,W Finnie,8,9,2,3,5,2,2,3,0,0
+E1,22/10/2024,Sheffield Weds,Swansea,0,0,D,M Donohue,8,9,0,1,9,6,0,4,0,0
+E1,22/10/2024,Stoke,Bristol City,2,2,D,D Webb,10,28,6,10,6,13,3,1,0,0
+E1,22/10/2024,QPR,Coventry,1,1,D,J Bell,16,8,5,3,7,3,2,1,0,0
+E1,23/10/2024,Blackburn,West Brom,0,0,D,J Busby,8,9,2,4,4,4,2,0,0,0
+E1,23/10/2024,Hull,Burnley,1,1,D,D Whitestone,11,11,2,5,4,8,0,1,0,0
+E1,23/10/2024,Luton,Sunderland,1,2,A,T Nield,19,9,4,5,10,3,2,4,0,0
+E1,23/10/2024,Millwall,Plymouth,1,0,H,S Allison,13,9,6,2,6,2,5,1,0,0
+E1,23/10/2024,Middlesbrough,Sheffield United,1,0,H,A Davies,18,9,6,5,8,6,0,1,0,0
+E1,25/10/2024,Portsmouth,Sheffield Weds,1,2,A,T Robinson,9,9,2,3,7,7,1,3,0,0
+E1,26/10/2024,Bristol City,Leeds,0,0,D,J Linington,4,17,0,5,7,6,1,3,0,0
+E1,26/10/2024,Coventry,Luton,3,2,H,R Madley,26,9,10,5,11,5,2,3,0,1
+E1,26/10/2024,Watford,Blackburn,1,0,H,D England,10,12,1,2,6,3,5,4,0,0
+E1,26/10/2024,Burnley,QPR,0,0,D,A Kitchen,22,2,4,0,16,1,0,1,0,0
+E1,26/10/2024,Derby,Hull,1,1,D,T Nield,14,11,3,5,5,3,1,4,0,0
+E1,26/10/2024,Plymouth,Preston,3,3,D,A Davies,12,16,6,8,2,1,0,3,0,0
+E1,26/10/2024,Sheffield United,Stoke,2,0,H,B Toner,19,7,6,3,5,3,4,2,0,0
+E1,26/10/2024,Sunderland,Oxford,2,0,H,O Langford,13,5,6,2,8,2,2,2,0,0
+E1,26/10/2024,Swansea,Millwall,0,1,A,J Busby,17,6,5,2,10,6,1,4,0,0
+E1,26/10/2024,West Brom,Cardiff,0,0,D,J Smith,19,5,4,0,12,1,4,3,0,0
+E1,27/10/2024,Norwich,Middlesbrough,3,3,D,J Bell,9,14,3,8,3,2,2,3,1,0
+E1,01/11/2024,Luton,West Brom,1,1,D,D Whitestone,13,10,5,3,6,3,1,2,0,0
+E1,02/11/2024,Blackburn,Sheffield United,0,2,A,O Langford,9,20,0,9,5,8,1,2,0,0
+E1,02/11/2024,Oxford,Swansea,1,2,A,M Salisbury,9,16,2,5,1,8,1,1,0,0
+E1,02/11/2024,Stoke,Derby,2,1,H,J Smith,13,9,4,3,9,4,2,3,0,0
+E1,02/11/2024,Cardiff,Norwich,2,1,H,L Smith,11,16,5,6,4,4,3,2,0,0
+E1,02/11/2024,Hull,Portsmouth,1,1,D,A Backhouse,10,9,3,5,5,3,1,4,0,0
+E1,02/11/2024,Leeds,Plymouth,3,0,H,D Webb,23,0,7,0,9,0,0,0,0,0
+E1,02/11/2024,Middlesbrough,Coventry,0,3,A,T Bramall,9,10,1,4,6,8,1,3,1,0
+E1,02/11/2024,Preston,Bristol City,1,3,A,G Eltringham,14,5,2,3,4,1,4,3,0,0
+E1,02/11/2024,QPR,Sunderland,0,0,D,B Toner,17,8,3,1,6,6,1,2,0,1
+E1,02/11/2024,Sheffield Weds,Watford,2,6,A,S Allison,14,16,6,8,6,2,3,3,0,0
+E1,03/11/2024,Millwall,Burnley,1,0,H,G Ward,12,8,3,0,2,3,2,2,0,0
+E1,05/11/2024,Bristol City,Sheffield United,1,2,A,J Busby,12,11,2,4,2,5,0,2,1,0
+E1,05/11/2024,Oxford,Hull,1,0,H,W Finnie,4,12,2,2,2,6,2,1,0,0
+E1,05/11/2024,QPR,Middlesbrough,1,4,A,O Langford,7,12,5,8,8,5,0,2,0,0
+E1,05/11/2024,Sheffield Weds,Norwich,2,0,H,S Martin,12,5,5,3,2,5,0,0,0,0
+E1,05/11/2024,Plymouth,Portsmouth,1,0,H,J Bell,10,14,4,4,5,6,4,2,0,0
+E1,05/11/2024,Swansea,Watford,1,0,H,J Smith,12,7,3,0,6,8,3,2,0,0
+E1,06/11/2024,Blackburn,Stoke,0,2,A,A Davies,25,15,8,7,9,4,1,2,0,0
+E1,06/11/2024,Coventry,Derby,1,2,A,J Linington,11,3,3,1,9,6,0,2,0,0
+E1,06/11/2024,Millwall,Leeds,1,0,H,L Doughty,6,14,3,4,2,12,2,1,0,0
+E1,06/11/2024,Luton,Cardiff,1,0,H,M Donohue,8,10,3,3,6,6,2,1,0,0
+E1,06/11/2024,Preston,Sunderland,0,0,D,L Smith,14,10,2,2,4,4,2,1,0,0
+E1,07/11/2024,West Brom,Burnley,0,0,D,T Nield,11,12,1,4,2,8,3,3,0,0
+E1,08/11/2024,Watford,Oxford,1,0,H,A Backhouse,16,10,8,3,11,4,5,2,0,0
+E1,09/11/2024,Cardiff,Blackburn,1,3,A,G Ward,20,10,8,7,12,1,0,3,0,0
+E1,09/11/2024,Middlesbrough,Luton,5,1,H,T Harrington,11,5,6,3,1,1,1,4,0,0
+E1,09/11/2024,Stoke,Millwall,1,1,D,J Bell,8,7,3,1,9,2,2,2,0,0
+E1,09/11/2024,Derby,Plymouth,1,1,D,S Hooper,20,5,4,2,8,3,1,4,0,0
+E1,09/11/2024,Leeds,QPR,2,0,H,M Donohue,21,5,6,0,7,1,1,2,0,0
+E1,09/11/2024,Norwich,Bristol City,0,2,A,F Hallam,9,9,3,2,3,3,2,0,0,0
+E1,09/11/2024,Portsmouth,Preston,3,1,H,J Busby,18,6,6,1,11,5,1,0,0,0
+E1,09/11/2024,Sunderland,Coventry,2,2,D,L Doughty,9,8,5,3,2,7,3,4,0,0
+E1,10/11/2024,Sheffield United,Sheffield Weds,1,0,H,L Smith,8,10,1,0,5,6,1,3,0,0
+E1,10/11/2024,Hull,West Brom,1,2,A,A Kitchen,13,5,3,3,4,3,1,2,0,0
+E1,10/11/2024,Burnley,Swansea,1,0,H,D Webb,2,9,7,4,5,1,1,3,0,0
+E1,22/11/2024,Plymouth,Watford,2,2,D,A Davies,10,12,3,5,2,8,2,1,0,0
+E1,23/11/2024,Bristol City,Burnley,0,1,A,R Madley,7,14,2,5,8,3,3,4,0,0
+E1,23/11/2024,Coventry,Sheffield United,2,2,D,D Bond,20,7,6,2,12,2,4,2,0,1
+E1,23/11/2024,Sheffield Weds,Cardiff,1,1,D,A Kitchen,16,9,3,4,6,2,0,1,0,0
+E1,23/11/2024,Luton,Hull,1,0,H,T Bramall,7,14,2,2,10,4,2,1,0,0
+E1,23/11/2024,Millwall,Sunderland,1,1,D,J Busby,11,9,5,6,10,2,1,2,0,0
+E1,23/11/2024,Oxford,Middlesbrough,2,6,A,J Smith,11,16,7,12,6,9,1,3,0,0
+E1,23/11/2024,Preston,Derby,1,1,D,D Webb,11,5,3,1,7,3,2,2,0,0
+E1,23/11/2024,QPR,Stoke,1,1,D,G Ward,23,9,5,5,10,4,3,2,0,0
+E1,23/11/2024,West Brom,Norwich,2,2,D,L Smith,22,11,6,5,11,2,1,2,0,0
+E1,24/11/2024,Swansea,Leeds,3,4,A,D Whitestone,10,13,5,4,1,2,1,2,0,0
+E1,26/11/2024,Burnley,Coventry,2,0,H,A Backhouse,12,3,3,1,6,2,0,1,0,0
+E1,26/11/2024,Hull,Sheffield Weds,0,2,A,O Langford,9,16,3,4,4,6,1,2,0,0
+E1,26/11/2024,Norwich,Plymouth,6,1,H,S Gill,19,13,10,4,8,4,0,1,0,0
+E1,26/11/2024,Sheffield United,Oxford,3,0,H,L Doughty,14,9,8,3,7,7,1,1,0,0
+E1,26/11/2024,Stoke,Preston,0,0,D,M Donohue,12,8,1,3,8,10,1,1,0,0
+E1,26/11/2024,Watford,Bristol City,1,0,H,J Linington,7,14,1,5,3,6,2,2,0,0
+E1,26/11/2024,Sunderland,West Brom,0,0,D,R Madley,18,2,2,0,13,2,0,0,0,0
+E1,27/11/2024,Cardiff,QPR,0,2,A,S Martin,24,10,7,5,14,4,0,1,0,0
+E1,27/11/2024,Leeds,Luton,3,0,H,S Allison,20,7,11,4,9,1,1,2,0,0
+E1,27/11/2024,Middlesbrough,Blackburn,0,1,A,J Bell,10,7,2,2,5,3,1,0,0,0
+E1,27/11/2024,Derby,Swansea,1,2,A,B Toner,18,3,7,2,6,2,3,1,0,0
+E1,29/11/2024,Sheffield United,Sunderland,1,0,H,G Ward,14,16,4,2,8,8,4,2,1,1
+E1,30/11/2024,Middlesbrough,Hull,3,1,H,A Martin,21,10,9,3,7,6,1,2,0,0
+E1,30/11/2024,Oxford,Millwall,1,1,D,A Backhouse,8,11,3,3,2,11,0,4,0,0
+E1,30/11/2024,Watford,QPR,0,0,D,A Kitchen,17,16,6,1,7,5,2,3,0,0
+E1,30/11/2024,Blackburn,Leeds,1,0,H,L Smith,11,13,2,5,3,9,2,2,0,0
+E1,30/11/2024,Bristol City,Plymouth,4,0,H,T Robinson,25,4,12,2,5,2,1,3,0,0
+E1,30/11/2024,Coventry,Cardiff,2,2,D,J Bell,11,10,6,4,5,1,1,5,0,0
+E1,30/11/2024,Norwich,Luton,4,2,H,J Smith,16,12,6,3,6,5,1,2,0,0
+E1,30/11/2024,Preston,West Brom,1,1,D,T Bramall,13,8,6,3,7,4,2,1,0,0
+E1,30/11/2024,Stoke,Burnley,0,2,A,O Langford,14,16,5,4,6,4,2,0,0,0
+E1,30/11/2024,Swansea,Portsmouth,2,2,D,W Finnie,22,6,6,4,9,1,2,4,0,0
+E1,01/12/2024,Derby,Sheffield Weds,1,2,A,J Busby,13,10,4,2,7,5,5,1,0,0
+E1,06/12/2024,Burnley,Middlesbrough,1,1,D,A Kitchen,15,10,4,5,11,3,1,0,0,0
+E1,07/12/2024,Leeds,Derby,2,0,H,M Donohue,18,3,6,1,10,2,0,1,0,0
+E1,07/12/2024,Sheffield Weds,Preston,1,1,D,R Madley,13,14,4,7,6,3,4,2,0,0
+E1,07/12/2024,Sunderland,Stoke,2,1,H,C Pawson,25,11,10,3,9,4,0,0,0,0
+E1,07/12/2024,Hull,Blackburn,0,1,A,T Kirk,14,5,6,1,9,2,2,4,0,0
+E1,07/12/2024,Luton,Swansea,1,1,D,J Bell,8,20,2,10,5,8,0,0,0,0
+E1,07/12/2024,Millwall,Coventry,0,1,A,T Bramall,9,14,0,3,7,8,2,1,0,0
+E1,07/12/2024,Portsmouth,Bristol City,3,0,H,S Gill,13,11,8,2,6,7,3,3,0,0
+E1,07/12/2024,QPR,Norwich,3,0,H,A Backhouse,9,5,5,1,2,10,5,2,0,0
+E1,08/12/2024,West Brom,Sheffield United,2,2,D,D Webb,11,12,4,5,6,5,2,4,0,0
+E1,10/12/2024,Burnley,Derby,0,0,D,A Davies,14,6,4,1,6,2,1,1,0,0
+E1,10/12/2024,Luton,Stoke,2,1,H,T Nield,18,15,8,4,10,4,1,2,0,0
+E1,10/12/2024,Plymouth,Swansea,1,2,A,S Martin,14,10,2,2,6,3,0,3,0,0
+E1,10/12/2024,Portsmouth,Norwich,0,0,D,A Kitchen,15,5,1,4,8,3,3,5,0,0
+E1,10/12/2024,Sheffield Weds,Blackburn,0,1,A,J Smith,16,8,4,3,8,3,0,2,0,0
+E1,10/12/2024,Sunderland,Bristol City,1,1,D,D Whitestone,21,7,5,2,8,4,2,5,0,0
+E1,10/12/2024,Leeds,Middlesbrough,3,1,H,B Toner,17,6,5,2,7,4,1,2,0,0
+E1,11/12/2024,Cardiff,Preston,0,2,A,J Linington,13,14,4,4,7,2,2,5,0,0
+E1,11/12/2024,Hull,Watford,1,1,D,L Doughty,13,12,4,2,6,2,2,3,0,0
+E1,11/12/2024,Millwall,Sheffield United,0,1,A,M Donohue,11,9,3,1,7,3,0,2,0,0
+E1,11/12/2024,QPR,Oxford,2,0,H,A Herczeg,11,4,4,1,0,4,2,2,0,0
+E1,11/12/2024,West Brom,Coventry,2,0,H,J Busby,10,16,2,4,9,9,1,1,0,0
+E1,13/12/2024,Derby,Portsmouth,4,0,H,O Langford,17,3,7,0,5,3,0,1,0,0
+E1,14/12/2024,Bristol City,QPR,1,1,D,L Smith,17,5,5,2,10,3,1,2,0,0
+E1,14/12/2024,Coventry,Hull,2,1,H,R Madley,18,10,7,4,10,2,3,3,0,0
+E1,14/12/2024,Preston,Leeds,1,1,D,J Busby,5,18,2,4,2,8,3,1,0,0
+E1,14/12/2024,Blackburn,Luton,2,0,H,M Salisbury,12,10,6,4,4,4,3,2,0,1
+E1,14/12/2024,Middlesbrough,Millwall,1,0,H,G Eltringham,11,12,2,4,3,4,2,2,0,0
+E1,14/12/2024,Oxford,Sheffield Weds,1,3,A,S Martin,11,15,5,9,7,11,0,1,0,0
+E1,14/12/2024,Sheffield United,Plymouth,2,0,H,F Hallam,10,12,3,4,2,3,0,2,0,0
+E1,14/12/2024,Stoke,Cardiff,2,2,D,J Smith,14,19,5,4,4,4,4,1,0,0
+E1,14/12/2024,Swansea,Sunderland,2,3,A,A Davies,10,13,4,5,2,4,1,4,0,0
+E1,15/12/2024,Watford,West Brom,2,1,H,G Ward,14,15,7,6,4,5,2,3,0,0
+E1,15/12/2024,Norwich,Burnley,1,2,A,A Madley,12,10,6,5,6,5,3,1,0,0
+E1,20/12/2024,Luton,Derby,2,1,H,A Kitchen,18,10,5,3,7,4,1,3,0,0
+E1,21/12/2024,Hull,Swansea,2,1,H,T Bramall,12,8,5,2,3,5,2,2,0,0
+E1,21/12/2024,Portsmouth,Coventry,4,1,H,D Whitestone,12,7,7,3,10,2,1,0,0,0
+E1,21/12/2024,Sheffield Weds,Stoke,2,0,H,S Allison,6,15,4,4,6,6,2,2,1,0
+E1,21/12/2024,Burnley,Watford,2,1,H,J Linington,15,9,5,2,7,3,3,1,0,0
+E1,21/12/2024,Cardiff,Sheffield United,0,2,A,D Bond,8,12,2,5,3,6,3,1,0,0
+E1,21/12/2024,Leeds,Oxford,4,0,H,J Bell,23,6,9,0,5,0,0,1,0,0
+E1,21/12/2024,Millwall,Blackburn,1,0,H,D Webb,17,6,4,1,6,4,0,2,0,0
+E1,21/12/2024,Plymouth,Middlesbrough,3,3,D,W Finnie,12,17,5,6,3,6,2,2,0,0
+E1,21/12/2024,QPR,Preston,2,1,H,M Donohue,16,2,4,2,5,1,1,0,0,1
+E1,21/12/2024,Sunderland,Norwich,2,1,H,L Doughty,7,7,4,4,4,2,5,3,0,1
+E1,22/12/2024,West Brom,Bristol City,2,0,H,T Kirk,17,8,4,2,6,1,2,3,0,0
+E1,26/12/2024,Blackburn,Sunderland,2,2,D,R Madley,12,13,3,4,5,4,2,3,0,0
+E1,26/12/2024,Bristol City,Luton,1,0,H,P Bankes,10,7,3,2,5,4,2,1,0,0
+E1,26/12/2024,Coventry,Plymouth,4,0,H,A Herczeg,19,5,9,1,4,4,0,1,0,1
+E1,26/12/2024,Middlesbrough,Sheffield Weds,3,3,D,A Backhouse,7,15,4,5,1,9,0,2,1,0
+E1,26/12/2024,Norwich,Millwall,2,1,H,T Nield,9,8,4,2,4,2,2,1,0,0
+E1,26/12/2024,Oxford,Cardiff,3,2,H,G Ward,13,8,5,3,3,0,1,1,0,0
+E1,26/12/2024,Preston,Hull,1,0,H,J Smith,8,10,2,4,2,2,3,1,0,0
+E1,26/12/2024,Sheffield United,Burnley,0,2,A,O Langford,9,8,3,4,6,5,3,1,0,0
+E1,26/12/2024,Swansea,QPR,3,0,H,B Toner,10,4,8,0,3,3,2,3,0,0
+E1,26/12/2024,Watford,Portsmouth,2,1,H,G Eltringham,13,5,6,1,11,5,1,6,1,0
+E1,26/12/2024,Derby,West Brom,2,1,H,J Gillett,13,14,4,3,5,3,1,1,0,0
+E1,26/12/2024,Stoke,Leeds,0,2,A,S Martin,3,20,2,5,1,7,4,0,0,0
+E1,29/12/2024,Norwich,QPR,1,1,D,S Barrott,19,4,4,0,4,4,1,4,0,0
+E1,29/12/2024,Preston,Sheffield Weds,3,1,H,S Gill,14,18,7,3,3,6,0,2,0,0
+E1,29/12/2024,Sheffield United,West Brom,1,1,D,S Attwell,14,10,2,6,2,2,3,2,0,0
+E1,29/12/2024,Blackburn,Hull,0,1,A,D Whitestone,14,8,2,3,8,3,3,0,0,0
+E1,29/12/2024,Bristol City,Portsmouth,3,0,H,J Busby,20,5,7,2,10,4,1,1,0,0
+E1,29/12/2024,Coventry,Millwall,0,0,D,A Kitchen,6,10,1,2,5,5,0,1,0,0
+E1,29/12/2024,Oxford,Plymouth,2,0,H,D Webb,14,11,5,2,9,6,0,2,0,0
+E1,29/12/2024,Stoke,Sunderland,1,0,H,J Bell,11,22,4,7,4,12,5,2,0,0
+E1,29/12/2024,Swansea,Luton,2,1,H,F Hallam,12,4,9,1,8,1,1,2,0,1
+E1,29/12/2024,Watford,Cardiff,1,2,A,S Allison,9,9,1,3,4,2,2,3,0,0
+E1,29/12/2024,Derby,Leeds,0,1,A,A Davies,4,17,1,6,2,9,1,1,0,0
+E1,29/12/2024,Middlesbrough,Burnley,0,0,D,J Smith,8,8,3,1,1,4,1,3,0,0
+E1,01/01/2025,Plymouth,Bristol City,2,2,D,T Robinson,15,14,7,6,1,6,1,0,0,0
+E1,01/01/2025,QPR,Watford,3,1,H,S Martin,9,12,5,3,2,6,4,4,0,0
+E1,01/01/2025,Millwall,Oxford,0,1,A,R Ricardo,15,8,4,2,3,4,0,1,0,0
+E1,01/01/2025,Burnley,Stoke,0,0,D,G Ward,18,14,2,3,6,2,1,4,1,0
+E1,01/01/2025,Cardiff,Coventry,1,1,D,G Eltringham,12,17,2,7,6,9,2,0,1,0
+E1,01/01/2025,Leeds,Blackburn,1,1,D,O Langford,12,4,4,2,8,3,2,4,0,0
+E1,01/01/2025,Luton,Norwich,0,1,A,J Gillett,14,10,3,2,9,5,1,1,0,0
+E1,01/01/2025,Portsmouth,Swansea,4,0,H,J Linington,14,12,6,3,6,6,1,0,0,0
+E1,01/01/2025,Sheffield Weds,Derby,4,2,H,L Smith,13,17,8,8,4,11,1,2,0,0
+E1,01/01/2025,West Brom,Preston,3,1,H,R Madley,12,10,7,5,3,5,1,4,0,0
+E1,01/01/2025,Hull,Middlesbrough,0,1,A,L Doughty,7,17,0,6,3,7,2,1,0,0
+E1,01/01/2025,Sunderland,Sheffield United,2,1,H,M Donohue,14,16,6,3,4,10,4,1,0,0
+E1,04/01/2025,Blackburn,Burnley,0,1,A,A Kitchen,11,4,1,2,10,0,2,2,0,0
+E1,04/01/2025,Stoke,Plymouth,0,0,D,D Whitestone,18,2,3,1,6,3,1,2,0,0
+E1,04/01/2025,Swansea,West Brom,1,1,D,S Allison,11,16,2,4,5,6,2,4,0,0
+E1,04/01/2025,Bristol City,Derby,1,0,H,W Finnie,11,9,2,3,6,7,3,1,0,0
+E1,04/01/2025,Hull,Leeds,3,3,D,A Backhouse,15,17,6,9,5,7,0,1,0,0
+E1,04/01/2025,Middlesbrough,Cardiff,1,1,D,T Nield,9,8,3,2,4,4,2,3,0,0
+E1,04/01/2025,Norwich,Coventry,2,1,H,J Bell,24,6,9,2,9,1,1,2,0,0
+E1,04/01/2025,Preston,Oxford,1,1,D,B Toner,19,5,5,3,4,2,3,3,0,0
+E1,04/01/2025,Sheffield Weds,Millwall,2,2,D,R Jones,14,14,2,6,4,2,1,3,0,0
+E1,04/01/2025,Watford,Sheffield United,1,2,A,D Webb,7,7,4,6,4,0,2,1,0,0
+E1,05/01/2025,Sunderland,Portsmouth,1,0,H,T Bramall,24,6,8,1,7,3,1,2,0,1
+E1,06/01/2025,QPR,Luton,2,1,H,A Davies,15,18,6,4,3,4,1,1,0,0
+E1,14/01/2025,Cardiff,Watford,1,1,D,O Langford,12,4,4,2,7,3,1,2,0,0
+E1,14/01/2025,Plymouth,Oxford,1,1,D,S Allison,11,8,2,3,6,3,1,1,0,0
+E1,15/01/2025,Blackburn,Portsmouth,3,0,H,F Hallam,13,11,6,2,5,6,1,3,0,0
+E1,17/01/2025,Burnley,Sunderland,0,0,D,A Backhouse,9,14,4,3,5,4,3,2,0,0
+E1,18/01/2025,Cardiff,Swansea,3,0,H,J Bell,11,6,6,2,3,6,1,4,0,0
+E1,18/01/2025,Millwall,Hull,0,1,A,S Martin,12,7,1,2,1,3,1,1,0,0
+E1,18/01/2025,Plymouth,QPR,0,1,A,D Bond,4,15,1,7,8,6,1,3,0,0
+E1,18/01/2025,Coventry,Bristol City,1,0,H,R Madley,16,10,4,2,3,5,0,0,0,0
+E1,18/01/2025,Derby,Watford,0,2,A,A Herczeg,15,15,3,5,4,8,1,3,0,0
+E1,18/01/2025,Luton,Preston,0,0,D,T Robinson,9,2,4,0,3,1,3,2,0,0
+E1,18/01/2025,Oxford,Blackburn,1,0,H,W Finnie,17,14,7,4,4,3,1,3,0,0
+E1,18/01/2025,Portsmouth,Middlesbrough,2,1,H,G Ward,13,12,5,5,7,5,1,2,0,0
+E1,18/01/2025,Sheffield United,Norwich,2,0,H,J Smith,22,11,6,0,7,6,1,2,0,0
+E1,18/01/2025,West Brom,Stoke,1,1,D,J Linington,23,5,4,2,12,0,2,0,0,0
+E1,19/01/2025,Leeds,Sheffield Weds,3,0,H,D Webb,16,6,5,3,9,6,1,2,0,0
+E1,21/01/2025,Blackburn,Coventry,0,2,A,O Langford,14,9,7,4,4,4,0,1,0,0
+E1,21/01/2025,Derby,Sunderland,0,1,A,S Allison,9,8,3,3,8,4,1,1,0,0
+E1,21/01/2025,Hull,QPR,1,2,A,B Speedie,12,8,3,4,4,3,3,1,0,0
+E1,21/01/2025,Middlesbrough,West Brom,2,0,H,A Kitchen,14,14,4,1,5,5,1,0,0,0
+E1,21/01/2025,Oxford,Luton,3,2,H,S Martin,12,8,5,3,6,5,3,3,0,0
+E1,21/01/2025,Swansea,Sheffield United,1,2,A,D Whitestone,8,14,5,3,1,2,3,4,1,0
+E1,21/01/2025,Watford,Preston,1,2,A,T Nield,10,15,4,8,4,2,0,2,0,0
+E1,21/01/2025,Millwall,Cardiff,2,2,D,D Webb,7,13,3,5,4,2,0,0,0,0
+E1,22/01/2025,Leeds,Norwich,2,0,H,M Donohue,14,3,7,0,9,4,4,2,0,0
+E1,22/01/2025,Portsmouth,Stoke,3,1,H,J Smith,17,8,7,2,7,1,2,5,0,0
+E1,22/01/2025,Sheffield Weds,Bristol City,2,2,D,J Linington,16,13,5,3,7,4,2,2,0,0
+E1,22/01/2025,Plymouth,Burnley,0,5,A,J Busby,4,17,1,9,1,5,1,0,0,0
+E1,24/01/2025,Sheffield United,Hull,0,3,A,A Kitchen,16,8,2,5,11,1,0,2,0,0
+E1,25/01/2025,Luton,Millwall,0,1,A,G Ward,12,13,2,6,7,5,2,4,0,0
+E1,25/01/2025,Norwich,Swansea,5,1,H,T Bramall,18,12,8,3,7,8,2,1,0,0
+E1,25/01/2025,Stoke,Oxford,0,0,D,F Hallam,7,13,4,4,5,5,3,4,0,0
+E1,25/01/2025,Bristol City,Blackburn,2,1,H,M Donohue,16,10,5,3,1,7,1,4,0,0
+E1,25/01/2025,Cardiff,Derby,2,1,H,D Whitestone,17,9,9,6,5,10,2,1,0,0
+E1,25/01/2025,Coventry,Watford,2,1,H,M Coy,14,12,2,3,5,3,3,4,0,0
+E1,25/01/2025,Preston,Middlesbrough,2,1,H,J Busby,10,16,4,6,6,4,3,1,0,0
+E1,25/01/2025,QPR,Sheffield Weds,0,2,A,S Allison,13,15,2,5,12,6,2,1,0,0
+E1,25/01/2025,Sunderland,Plymouth,2,2,D,O Langford,12,7,5,3,7,2,1,4,0,0
+E1,25/01/2025,West Brom,Portsmouth,5,1,H,J Gillett,18,14,11,4,7,5,0,3,0,0
+E1,27/01/2025,Burnley,Leeds,0,0,D,J Smith,4,8,0,1,1,5,0,3,0,0
+E1,28/01/2025,Portsmouth,Millwall,0,1,A,D Whitestone,15,7,3,1,7,3,0,2,0,0
+E1,31/01/2025,Blackburn,Preston,2,1,H,J Smith,13,11,2,2,7,4,1,1,0,0
+E1,01/02/2025,Oxford,Bristol City,1,1,D,O Langford,20,7,4,2,5,3,4,2,0,2
+E1,01/02/2025,Plymouth,West Brom,2,1,H,D Whitestone,8,11,4,4,2,5,0,1,0,0
+E1,01/02/2025,Watford,Norwich,0,1,A,L Smith,9,16,1,5,4,6,3,0,1,0
+E1,01/02/2025,Derby,Sheffield United,0,1,A,T Nield,10,6,2,3,2,2,1,1,0,0
+E1,01/02/2025,Hull,Stoke,1,2,A,W Finnie,22,11,8,5,8,4,1,1,0,0
+E1,01/02/2025,Leeds,Cardiff,7,0,H,M Salisbury,29,2,12,2,14,1,0,2,0,0
+E1,01/02/2025,Millwall,QPR,2,1,H,J Busby,7,13,4,5,2,11,1,2,0,0
+E1,01/02/2025,Portsmouth,Burnley,0,0,D,D Webb,18,14,3,6,3,3,3,1,0,0
+E1,01/02/2025,Sheffield Weds,Luton,1,1,D,B Toner,17,8,4,1,9,5,1,1,0,0
+E1,01/02/2025,Swansea,Coventry,0,2,A,S Allison,6,16,1,5,8,2,2,0,0,0
+E1,03/02/2025,Middlesbrough,Sunderland,2,3,A,S Martin,12,12,4,9,1,5,2,3,0,0
+E1,04/02/2025,Burnley,Oxford,1,0,H,J Bell,15,7,7,0,12,3,2,2,0,0
+E1,04/02/2025,QPR,Blackburn,2,1,H,J Linington,17,10,6,4,11,2,0,0,0,0
+E1,05/02/2025,Coventry,Leeds,0,2,A,D Whitestone,9,20,4,8,3,8,2,1,0,0
+E1,08/02/2025,Sunderland,Watford,2,2,D,R Jones,14,11,7,5,7,3,5,1,0,0
+E1,08/02/2025,West Brom,Sheffield Weds,2,1,H,T Nield,15,15,5,4,12,2,2,3,1,0
+E1,08/02/2025,Norwich,Derby,1,1,D,R Ricardo,8,6,3,2,2,4,2,2,0,0
+E1,08/02/2025,Sheffield United,Portsmouth,2,1,H,O Langford,11,16,3,5,5,5,4,1,0,0
+E1,09/02/2025,Bristol City,Swansea,0,1,A,J Busby,19,9,3,5,11,3,0,0,0,0
+E1,11/02/2025,Coventry,QPR,1,0,H,W Finnie,10,12,6,3,10,9,3,2,0,0
+E1,11/02/2025,Derby,Oxford,0,0,D,S Martin,14,6,4,1,3,4,1,0,0,0
+E1,11/02/2025,Portsmouth,Cardiff,2,1,H,T Nield,19,12,8,6,10,4,2,2,0,0
+E1,11/02/2025,Watford,Leeds,0,4,A,O Langford,6,20,2,7,7,7,0,0,0,0
+E1,11/02/2025,Norwich,Preston,0,1,A,G Ward,11,8,1,1,8,3,1,3,0,0
+E1,12/02/2025,Bristol City,Stoke,2,0,H,J Bell,10,5,6,0,2,1,2,2,0,0
+E1,12/02/2025,Burnley,Hull,2,0,H,S Allison,16,9,5,3,9,3,0,1,0,0
+E1,12/02/2025,Plymouth,Millwall,5,1,H,J Simpson,13,13,7,6,2,6,1,0,0,0
+E1,12/02/2025,Sunderland,Luton,2,0,H,J Busby,13,4,3,1,6,1,0,2,0,0
+E1,12/02/2025,Swansea,Sheffield Weds,0,1,A,E Bell,4,10,1,5,1,7,0,2,0,0
+E1,12/02/2025,Sheffield United,Middlesbrough,3,1,H,M Donohue,18,10,9,4,10,4,2,3,0,0
+E1,12/02/2025,West Brom,Blackburn,0,2,A,D Webb,13,6,3,4,11,1,0,1,0,0
+E1,14/02/2025,QPR,Derby,4,0,H,D Webb,12,7,5,1,2,3,0,2,0,0
+E1,15/02/2025,Cardiff,Bristol City,1,1,D,T Harrington,13,11,6,4,4,5,2,2,0,0
+E1,15/02/2025,Oxford,Portsmouth,0,2,A,A Backhouse,10,13,1,4,4,5,0,2,0,0
+E1,15/02/2025,Preston,Burnley,0,0,D,A Kitchen,5,11,1,2,2,6,2,3,0,0
+E1,15/02/2025,Blackburn,Plymouth,2,0,H,S Allison,17,7,7,3,6,3,0,2,0,0
+E1,15/02/2025,Hull,Norwich,1,1,D,B Toner,12,15,4,3,5,3,1,2,0,0
+E1,15/02/2025,Luton,Sheffield United,0,1,A,L Smith,14,12,5,4,5,3,1,3,0,0
+E1,15/02/2025,Middlesbrough,Watford,0,1,A,A Herczeg,13,14,5,6,8,5,2,2,0,0
+E1,15/02/2025,Millwall,West Brom,1,1,D,J Bell,11,7,6,3,5,2,1,2,0,0
+E1,15/02/2025,Sheffield Weds,Coventry,1,2,A,J Smith,22,9,8,4,10,1,0,1,0,0
+E1,15/02/2025,Stoke,Swansea,3,1,H,D Whitestone,8,7,5,2,1,6,3,1,0,0
+E1,17/02/2025,Leeds,Sunderland,2,1,H,S Attwell,21,6,4,6,10,0,3,6,0,0
+E1,18/02/2025,Preston,Millwall,1,1,D,M Donohue,16,9,4,3,7,4,0,4,0,0
+E1,19/02/2025,Luton,Plymouth,1,1,D,D Whitestone,17,3,2,1,10,2,0,2,0,0
+E1,21/02/2025,Bristol City,Middlesbrough,2,1,H,T Nield,21,11,7,4,4,1,0,2,0,0
+E1,21/02/2025,Burnley,Sheffield Weds,4,0,H,S Martin,7,11,4,2,4,9,3,4,0,0
+E1,22/02/2025,Derby,Millwall,0,1,A,E Bell,9,11,0,4,4,4,2,0,0,0
+E1,22/02/2025,Plymouth,Cardiff,1,1,D,J Bell,14,11,1,3,0,6,4,3,0,1
+E1,22/02/2025,Sunderland,Hull,0,1,A,F Hallam,17,8,2,4,5,3,0,3,0,0
+E1,22/02/2025,Coventry,Preston,2,1,H,O Langford,17,7,9,3,10,3,0,1,0,0
+E1,22/02/2025,Norwich,Stoke,4,2,H,J Busby,16,7,7,4,4,4,0,1,0,0
+E1,22/02/2025,Portsmouth,QPR,2,1,H,T Bramall,7,9,3,4,5,1,3,2,0,0
+E1,22/02/2025,Swansea,Blackburn,3,0,H,G Ward,14,6,5,2,5,7,0,2,0,0
+E1,22/02/2025,West Brom,Oxford,2,0,H,S Allison,22,5,5,0,13,2,2,3,0,0
+E1,23/02/2025,Watford,Luton,2,0,H,A Kitchen,10,10,5,2,4,6,2,2,0,0
+E1,24/02/2025,Sheffield United,Leeds,1,3,A,D Webb,10,18,4,8,3,5,1,1,0,0
+E1,25/02/2025,Cardiff,Hull,1,0,H,T Kirk,8,4,4,1,5,3,2,2,0,0
+E1,25/02/2025,Stoke,Middlesbrough,1,3,A,A Davies,12,16,3,6,5,1,2,2,0,0
+E1,28/02/2025,Sheffield Weds,Sunderland,1,2,A,W Finnie,9,11,4,4,5,9,1,1,0,0
+E1,01/03/2025,Blackburn,Norwich,1,1,D,L Doughty,10,11,1,3,5,2,0,1,1,0
+E1,01/03/2025,Leeds,West Brom,1,1,D,F Hallam,15,7,2,3,10,3,0,0,0,0
+E1,01/03/2025,Oxford,Coventry,2,3,A,J Simpson,10,18,4,6,3,11,3,3,0,0
+E1,01/03/2025,Luton,Portsmouth,1,0,H,S Allison,10,7,2,1,2,7,2,4,0,0
+E1,01/03/2025,Middlesbrough,Derby,1,0,H,G Ward,18,5,6,1,5,3,1,2,0,0
+E1,01/03/2025,QPR,Sheffield United,1,2,A,T Kirk,16,8,4,2,6,2,3,3,0,0
+E1,01/03/2025,Stoke,Watford,0,0,D,T Nield,8,8,2,1,4,5,1,2,0,0
+E1,04/03/2025,Cardiff,Burnley,1,2,A,J Linington,9,12,2,5,5,6,0,3,0,0
+E1,04/03/2025,Hull,Plymouth,2,0,H,A Davies,11,3,5,0,7,4,1,3,0,0
+E1,04/03/2025,Millwall,Bristol City,0,2,A,M Donohue,13,11,1,5,4,6,0,0,0,0
+E1,04/03/2025,Preston,Swansea,0,0,D,S Martin,20,8,5,1,6,1,0,0,0,0
+E1,07/03/2025,Norwich,Oxford,1,1,D,J Bell,15,3,6,2,12,1,0,2,0,0
+E1,08/03/2025,Coventry,Stoke,3,2,H,D Webb,13,11,3,4,7,5,1,3,0,0
+E1,08/03/2025,Watford,Millwall,1,2,A,G Ward,14,11,5,4,11,4,0,1,0,0
+E1,08/03/2025,Bristol City,Hull,1,1,D,J Linington,26,5,10,1,14,1,1,3,0,1
+E1,08/03/2025,Burnley,Luton,4,0,H,T Nield,16,3,3,2,6,4,3,2,0,1
+E1,08/03/2025,Derby,Blackburn,2,1,H,A Kitchen,9,13,2,4,2,4,3,3,0,0
+E1,08/03/2025,Plymouth,Sheffield Weds,0,3,A,O Langford,4,7,2,3,2,2,3,5,0,0
+E1,08/03/2025,Sheffield United,Preston,1,0,H,J Busby,11,8,4,3,8,3,1,4,0,0
+E1,08/03/2025,Sunderland,Cardiff,2,1,H,D Bond,19,6,4,2,4,3,1,2,0,0
+E1,08/03/2025,Swansea,Middlesbrough,1,0,H,R Ricardo,13,9,4,1,5,6,1,1,0,0
+E1,08/03/2025,West Brom,QPR,1,0,H,A Herczeg,2,10,1,1,3,4,4,4,1,0
+E1,09/03/2025,Portsmouth,Leeds,1,0,H,R Jones,13,13,3,4,7,6,2,0,0,0
+E1,11/03/2025,Burnley,West Brom,1,1,D,G Ward,8,7,2,3,6,2,0,2,1,0
+E1,11/03/2025,Cardiff,Luton,1,2,A,A Davies,12,9,4,4,4,3,1,1,0,0
+E1,11/03/2025,Derby,Coventry,2,0,H,S Allison,6,13,2,4,4,8,2,1,0,0
+E1,11/03/2025,Middlesbrough,QPR,2,1,H,D Webb,16,9,5,5,4,4,0,0,0,0
+E1,11/03/2025,Norwich,Sheffield Weds,2,3,A,B Speedie,10,15,3,5,9,3,0,4,0,0
+E1,11/03/2025,Sunderland,Preston,1,1,D,L Smith,20,15,2,2,7,2,1,3,0,0
+E1,11/03/2025,Sheffield United,Bristol City,1,1,D,S Martin,13,23,5,4,5,4,1,3,0,0
+E1,12/03/2025,Hull,Oxford,2,1,H,J Smith,14,12,2,3,4,6,2,1,1,0
+E1,12/03/2025,Leeds,Millwall,2,0,H,D Whitestone,18,4,2,0,4,3,0,0,0,0
+E1,12/03/2025,Portsmouth,Plymouth,1,2,A,M Donohue,16,6,3,3,7,0,2,1,0,1
+E1,12/03/2025,Watford,Swansea,1,0,H,J Simpson,9,12,2,3,1,6,3,2,0,0
+E1,12/03/2025,Stoke,Blackburn,1,0,H,F Hallam,8,10,3,2,3,4,2,2,0,0
+E1,14/03/2025,Bristol City,Norwich,2,1,H,S Allison,13,20,5,6,5,3,4,1,0,0
+E1,15/03/2025,Millwall,Stoke,1,0,H,A Davies,11,5,4,1,7,5,2,5,0,0
+E1,15/03/2025,QPR,Leeds,2,2,D,T Robinson,8,10,4,3,1,8,3,2,1,0
+E1,15/03/2025,Blackburn,Cardiff,1,2,A,A Herczeg,8,10,2,4,3,1,0,1,0,0
+E1,15/03/2025,Coventry,Sunderland,3,0,H,D Whitestone,21,6,5,1,6,1,1,2,0,0
+E1,15/03/2025,Luton,Middlesbrough,0,0,D,F Hallam,19,7,5,0,9,3,2,3,0,0
+E1,15/03/2025,Oxford,Watford,1,0,H,R Madley,8,16,3,4,4,5,1,1,0,1
+E1,15/03/2025,Plymouth,Derby,2,3,A,J Busby,11,9,3,5,7,3,0,3,0,0
+E1,15/03/2025,Preston,Portsmouth,2,1,H,T Harrington,14,9,6,2,6,5,1,1,1,0
+E1,15/03/2025,Swansea,Burnley,0,2,A,O Langford,5,12,1,5,4,4,1,0,0,0
+E1,15/03/2025,West Brom,Hull,1,1,D,J Simpson,16,7,3,4,6,5,1,5,0,0
+E1,16/03/2025,Sheffield Weds,Sheffield United,0,1,A,A Kitchen,14,9,3,2,7,2,3,3,0,0
+E1,28/03/2025,Sheffield United,Coventry,3,1,H,O Langford,16,11,6,4,8,2,1,2,0,0
+E1,29/03/2025,Hull,Luton,0,1,A,D Bond,14,8,3,2,10,4,0,0,0,0
+E1,29/03/2025,Watford,Plymouth,0,0,D,R Ricardo,17,7,1,1,14,5,1,3,0,0
+E1,29/03/2025,Burnley,Bristol City,1,0,H,A Kitchen,14,4,3,1,7,2,0,0,0,0
+E1,29/03/2025,Cardiff,Sheffield Weds,1,1,D,S Allison,14,9,5,2,9,1,2,1,0,0
+E1,29/03/2025,Leeds,Swansea,2,2,D,B Toner,15,9,7,6,5,4,3,4,0,0
+E1,29/03/2025,Middlesbrough,Oxford,2,1,H,M Donohue,24,9,4,3,11,5,0,2,0,0
+E1,29/03/2025,Norwich,West Brom,1,0,H,D Webb,9,16,3,7,3,6,1,0,0,0
+E1,29/03/2025,Portsmouth,Blackburn,1,0,H,J Simpson,3,9,2,3,2,5,4,2,0,0
+E1,29/03/2025,Stoke,QPR,3,1,H,T Harrington,11,9,6,3,3,2,1,3,0,0
+E1,29/03/2025,Sunderland,Millwall,1,0,H,R Madley,13,5,6,2,6,1,4,3,0,0
+E1,02/04/2025,Derby,Preston,2,0,H,S Martin,7,5,2,1,4,3,1,2,0,0
+E1,04/04/2025,Blackburn,Middlesbrough,0,2,A,J Busby,7,12,2,3,4,3,2,0,0,0
+E1,05/04/2025,Coventry,Burnley,1,2,A,J Bell,14,13,4,6,1,5,2,4,0,0
+E1,05/04/2025,Luton,Leeds,1,1,D,T Bramall,8,8,3,5,0,5,1,2,0,0
+E1,05/04/2025,West Brom,Sunderland,0,1,A,T Nield,21,7,3,3,6,6,2,3,0,0
+E1,05/04/2025,Bristol City,Watford,2,1,H,D Bond,7,8,4,3,2,2,1,1,0,0
+E1,05/04/2025,Millwall,Portsmouth,2,1,H,B Toner,14,6,3,3,11,4,0,4,0,0
+E1,05/04/2025,Oxford,Sheffield United,1,0,H,J Linington,9,15,3,4,2,10,2,3,0,0
+E1,05/04/2025,Plymouth,Norwich,2,1,H,G Ward,8,9,4,4,2,5,0,0,0,0
+E1,05/04/2025,Preston,Stoke,1,1,D,F Hallam,6,15,2,5,1,9,4,3,0,0
+E1,05/04/2025,QPR,Cardiff,0,0,D,D Whitestone,11,13,4,2,7,4,1,1,0,0
+E1,05/04/2025,Sheffield Weds,Hull,0,1,A,O Langford,15,8,4,2,5,3,2,1,0,0
+E1,05/04/2025,Swansea,Derby,1,0,H,A Davies,3,12,1,2,4,3,0,2,0,0
+E1,08/04/2025,Blackburn,Sheffield Weds,2,2,D,W Finnie,11,9,5,3,8,4,3,4,0,0
+E1,08/04/2025,Bristol City,West Brom,2,1,H,M Donohue,12,13,7,5,4,5,1,1,0,1
+E1,08/04/2025,Derby,Burnley,0,0,D,R Madley,9,8,1,2,8,4,2,0,0,0
+E1,08/04/2025,Norwich,Sunderland,0,0,D,J Simpson,11,7,4,3,4,4,2,4,0,0
+E1,08/04/2025,Preston,Cardiff,2,2,D,D Webb,14,14,4,6,4,6,0,2,0,0
+E1,08/04/2025,Sheffield United,Millwall,0,1,A,S Allison,25,7,5,2,11,4,0,1,0,0
+E1,08/04/2025,Stoke,Luton,1,1,D,D Whitestone,10,15,4,3,4,6,2,2,0,0
+E1,08/04/2025,Watford,Hull,1,0,H,J Bell,9,16,2,5,7,3,3,0,0,0
+E1,08/04/2025,Middlesbrough,Leeds,0,1,A,A Kitchen,17,5,2,3,4,4,1,1,0,0
+E1,09/04/2025,Oxford,QPR,1,3,A,E Bell,12,11,5,6,7,7,1,3,0,0
+E1,09/04/2025,Swansea,Plymouth,3,0,H,S Martin,18,6,8,3,3,1,0,2,0,0
+E1,09/04/2025,Coventry,Portsmouth,1,0,H,G Ward,16,10,3,1,5,4,1,3,0,0
+E1,11/04/2025,Burnley,Norwich,2,1,H,T Harrington,8,12,2,2,5,5,2,2,0,0
+E1,12/04/2025,Leeds,Preston,2,1,H,J Busby,20,3,5,2,6,5,2,1,0,0
+E1,12/04/2025,Plymouth,Sheffield United,2,1,H,O Langford,8,8,3,3,3,9,1,1,0,0
+E1,12/04/2025,Cardiff,Stoke,0,1,A,M Salisbury,16,12,3,5,3,3,1,3,0,0
+E1,12/04/2025,Luton,Blackburn,0,1,A,D Webb,18,4,3,2,9,2,1,3,0,1
+E1,12/04/2025,Millwall,Middlesbrough,1,0,H,T Nield,13,11,4,4,2,4,1,0,0,0
+E1,12/04/2025,Portsmouth,Derby,2,2,D,R Ricardo,15,10,5,4,6,3,5,4,0,0
+E1,12/04/2025,QPR,Bristol City,1,1,D,L Doughty,13,5,4,1,3,6,2,1,0,0
+E1,12/04/2025,Sheffield Weds,Oxford,0,1,A,A Davies,15,13,2,5,4,5,1,2,0,0
+E1,12/04/2025,Sunderland,Swansea,0,1,A,F Hallam,12,9,3,2,4,1,2,3,0,0
+E1,12/04/2025,West Brom,Watford,2,1,H,R Madley,10,15,5,3,3,6,4,2,0,0
+E1,14/04/2025,Hull,Coventry,1,1,D,A Kitchen,9,14,3,8,7,7,0,1,0,0
+E1,18/04/2025,Derby,Luton,0,1,A,J Linington,14,8,5,1,9,4,2,2,0,0
+E1,18/04/2025,Blackburn,Millwall,4,1,H,L Smith,17,12,6,6,8,6,0,1,0,0
+E1,18/04/2025,Bristol City,Sunderland,2,1,H,O Langford,27,4,7,2,5,2,1,3,0,1
+E1,18/04/2025,Coventry,West Brom,2,0,H,C Pawson,10,7,4,0,5,5,3,0,0,1
+E1,18/04/2025,Middlesbrough,Plymouth,2,1,H,A Backhouse,22,19,8,5,12,1,0,2,0,1
+E1,18/04/2025,Norwich,Portsmouth,3,5,A,T Kirk,11,22,6,10,6,5,1,3,0,0
+E1,18/04/2025,Preston,QPR,1,2,A,J Simpson,9,14,2,5,4,4,1,2,0,0
+E1,18/04/2025,Stoke,Sheffield Weds,2,0,H,S Martin,10,9,3,1,2,4,2,2,0,0
+E1,18/04/2025,Swansea,Hull,1,0,H,B Toner,20,11,3,3,4,7,2,2,0,1
+E1,18/04/2025,Watford,Burnley,1,2,A,M Donohue,11,16,5,7,4,1,3,4,2,0
+E1,18/04/2025,Sheffield United,Cardiff,2,0,H,T Harrington,15,11,5,3,7,1,1,1,0,0
+E1,18/04/2025,Oxford,Leeds,0,1,A,D Whitestone,9,11,2,4,2,5,4,2,0,0
+E1,21/04/2025,Cardiff,Oxford,1,1,D,F Hallam,12,2,3,1,4,0,1,3,0,0
+E1,21/04/2025,Hull,Preston,2,1,H,T Bramall,16,16,6,2,9,6,0,3,0,0
+E1,21/04/2025,Leeds,Stoke,6,0,H,D Bond,18,5,11,1,5,1,1,0,0,0
+E1,21/04/2025,Luton,Bristol City,3,1,H,J Busby,16,11,7,4,3,4,0,3,0,0
+E1,21/04/2025,Millwall,Norwich,3,1,H,E Bell,16,4,5,1,5,4,1,3,0,0
+E1,21/04/2025,Plymouth,Coventry,3,1,H,A Davies,10,11,5,3,3,4,1,1,0,0
+E1,21/04/2025,Portsmouth,Watford,1,0,H,S Allison,19,10,10,3,6,3,4,2,0,1
+E1,21/04/2025,QPR,Swansea,1,2,A,T Nield,6,10,2,2,5,3,1,1,0,0
+E1,21/04/2025,Sheffield Weds,Middlesbrough,2,1,H,R Madley,25,17,11,6,5,6,3,4,0,0
+E1,21/04/2025,Sunderland,Blackburn,0,1,A,J Bell,16,2,2,1,10,2,1,2,0,0
+E1,21/04/2025,West Brom,Derby,1,3,A,G Ward,13,5,2,4,4,3,1,2,0,0
+E1,21/04/2025,Burnley,Sheffield United,2,1,H,D Webb,10,15,4,4,3,4,1,3,0,0
+E1,25/04/2025,Stoke,Sheffield United,0,2,A,J Gillett,10,13,3,5,8,3,3,2,0,0
+E1,26/04/2025,Luton,Coventry,1,0,H,O Langford,23,3,8,0,18,2,2,5,1,1
+E1,26/04/2025,QPR,Burnley,0,5,A,J Linington,9,16,2,10,2,6,4,2,0,0
+E1,26/04/2025,Blackburn,Watford,2,1,H,E Bell,10,9,4,2,4,6,5,5,0,0
+E1,26/04/2025,Cardiff,West Brom,0,0,D,A Kitchen,18,17,5,5,9,5,1,0,0,0
+E1,26/04/2025,Hull,Derby,0,1,A,S Martin,15,6,2,2,5,3,1,2,0,0
+E1,26/04/2025,Middlesbrough,Norwich,0,0,D,D Whitestone,16,10,5,4,10,3,1,2,0,0
+E1,26/04/2025,Millwall,Swansea,1,0,H,B Speedie,16,12,4,4,4,7,1,1,0,0
+E1,26/04/2025,Oxford,Sunderland,2,0,H,T Robinson,17,10,4,0,3,6,3,1,0,0
+E1,26/04/2025,Preston,Plymouth,1,2,A,M Donohue,20,5,7,3,9,2,3,2,0,0
+E1,26/04/2025,Sheffield Weds,Portsmouth,1,1,D,L Doughty,18,2,5,1,5,4,1,2,0,0
+E1,28/04/2025,Leeds,Bristol City,4,0,H,J Bell,23,3,12,1,11,1,1,0,0,0
+E1,03/05/2025,Bristol City,Preston,2,2,D,J Linington,18,18,2,5,7,3,2,4,0,0
+E1,03/05/2025,Burnley,Millwall,3,1,H,A Kitchen,19,12,9,4,7,4,1,0,0,0
+E1,03/05/2025,Coventry,Middlesbrough,2,0,H,S Attwell,17,21,4,6,5,5,3,1,0,0
+E1,03/05/2025,Derby,Stoke,0,0,D,O Langford,12,4,4,1,5,4,2,1,0,0
+E1,03/05/2025,Norwich,Cardiff,4,2,H,W Finnie,22,19,8,6,6,9,3,2,0,1
+E1,03/05/2025,Plymouth,Leeds,1,2,A,J Simpson,6,25,0,4,1,7,2,2,0,0
+E1,03/05/2025,Portsmouth,Hull,1,1,D,J Busby,11,11,2,4,5,5,0,2,0,0
+E1,03/05/2025,Sheffield United,Blackburn,1,1,D,F Hallam,18,7,5,2,8,4,2,0,0,0
+E1,03/05/2025,Sunderland,QPR,0,1,A,A Backhouse,11,5,5,1,11,1,2,3,0,0
+E1,03/05/2025,Swansea,Oxford,3,3,D,J Bell,12,10,5,7,5,4,0,2,0,0
+E1,03/05/2025,Watford,Sheffield Weds,1,1,D,S Martin,18,7,5,2,8,2,0,1,0,0
+E1,03/05/2025,West Brom,Luton,5,3,H,D Bond,19,12,5,4,6,4,2,2,0,0

@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Prediction Model - Data Story</title>
+
+    <!-- Bootstrap 5.3 (jsDelivr) -->
+    <link href="https://fastly.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- D3 v7 (jsDelivr) -->
+    <script src="https://fastly.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+
+    <style>
+        /* ===== Design Tokens (regular hyphens; note: original used broken U+2011 dashes) ===== */
+        :root {
+            --ink: #14213d;
+            --ink-light: #41506b;
+            --muted: #8a94a6;
+            --canvas: #f7f9fc;
+            --card-white: #ffffff;
+            --accent-green: #2a9d8f;
+            --accent-blue: #264653;
+            --accent-red: #e76f51;
+            --accent-gold: #f4a261;
+            --border-soft: #e2e8f0;
+            --shadow-soft: 0 6px 16px rgba(20, 33, 61, 0.08);
+            --shadow-lift: 0 10px 24px rgba(20, 33, 61, 0.12);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, Georgia, serif;
+            background-color: var(--canvas);
+            color: var(--ink);
+            line-height: 1.7;
+        }
+
+        /* ===== Hero Landing ===== */
+        .hero-landing {
+            background: linear-gradient(135deg, var(--accent-blue) 0%, var(--ink) 100%);
+            color: #fff;
+            padding: 5rem 1.5rem 4.5rem;
+            text-align: center;
+        }
+        .hero-landing h1 {
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            letter-spacing: -0.01em;
+        }
+        .hero-sub {
+            font-size: 1.15rem;
+            opacity: 0.85;
+            max-width: 720px;
+            margin: 0 auto 1.5rem;
+        }
+        .hero-badges .badge {
+            font-size: 0.85rem;
+            font-weight: 500;
+            letter-spacing: 0.02em;
+            padding: 0.55rem 0.95rem;
+            border-radius: 999px;
+        }
+        .badge-outline {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            color: #fff;
+        }
+
+        /* ===== Sticky Bootstrap Navbar ===== */
+        .section-nav {
+            border-bottom: 1px solid var(--border-soft);
+            padding: 0;
+        }
+        .section-nav .nav-link {
+            color: var(--ink-light);
+            font-weight: 500;
+            white-space: nowrap;
+            padding: 0.85rem 0.25rem;
+            margin: 0 0.65rem;
+            border-bottom: 3px solid transparent;
+            transition: color 0.2s, border-color 0.2s;
+        }
+        .section-nav .nav-link:hover { color: var(--accent-green); }
+        .section-nav .nav-link.active {
+            color: var(--ink);
+            font-weight: 600;
+            border-bottom-color: var(--accent-gold);
+        }
+        .navbar-brand { color: var(--ink) !important; }
+
+        /* ===== Page Layout ===== */
+        .page-wrap {
+            padding: 3rem 1.5rem 4rem;
+        }
+        .chapter { margin-bottom: 4.5rem; scroll-margin-top: 90px; }
+        .chapter-header h2 {
+            font-size: 1.8rem;
+            color: var(--ink);
+            padding-bottom: 0.6rem;
+            border-bottom: 3px solid var(--accent-gold);
+            display: inline-block;
+        }
+
+        /* Pull-quote magazine style */
+        .pull-quote {
+            border-left: 4px solid var(--accent-gold);
+            padding: 1rem 1.5rem;
+            font-size: 1.2rem;
+            font-style: italic;
+            color: var(--ink-light);
+            margin: 2rem 0;
+            background: rgba(244, 162, 97, 0.06);
+            border-radius: 0 8px 8px 0;
+        }
+
+        /* Chart card */
+        .chart-card {
+            background: var(--card-white);
+            border: none;
+            border-radius: 12px;
+            box-shadow: var(--shadow-soft);
+            padding: 28px 20px;
+            margin: 2rem 0;
+            display: flex;
+            justify-content: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .chart-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lift);
+        }
+        .chart-card svg { max-width: 100%; height: auto; }
+        .caption {
+            text-align: center;
+            font-style: italic;
+            color: var(--muted);
+            margin-top: 0.25rem;
+            margin-bottom: 1.5rem;
+            font-size: 0.92rem;
+        }
+
+        /* Tooltip */
+        .tooltip-d3 {
+            position: absolute;
+            background: var(--ink);
+            color: #fff;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 14px;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.22s;
+            z-index: 200;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+        }
+
+        /* Data table */
+        .data-table th {
+            background-color: var(--accent-blue);
+            color: #fff;
+        }
+        .data-table td, .data-table th { padding: 12px 16px; }
+
+        .text-block {
+            font-size: 1.05rem;
+            color: var(--ink-light);
+            margin-bottom: 1rem;
+        }
+
+        /* Conclusion card */
+        .conclusion-card {
+            background: linear-gradient(120deg, #264653, #14213d);
+            color: #fff;
+            padding: 2.2rem;
+            border-radius: 12px;
+        }
+        .conclusion-card h2 { font-size: 1.5rem; }
+
+        /* ===== Scroll Fade-in ===== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        .reveal.is-visible { opacity: 1; transform: translateY(0); }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .reveal { opacity: 1; transform: none; transition: none; }
+        }
+
+        /* ===== Floating Side TOC (appears after hero) ===== */
+        .side-toc {
+            position: fixed;
+            right: 24px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 90;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+        }
+        .side-toc.toc-visible { opacity: 1; visibility: visible; }
+        .side-toc ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin: 0;
+            padding: 0;
+        }
+        .side-toc a {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--muted);
+            text-decoration: none;
+            font-size: 0.85rem;
+            white-space: nowrap;
+            transition: color 0.2s;
+        }
+        .side-toc a .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--border-soft);
+            transition: all 0.2s ease;
+        }
+        .side-toc a:hover { color: var(--ink); }
+        .side-toc a.active { color: var(--ink); font-weight: 600; }
+        .side-toc a.active .dot {
+            background: var(--accent-gold);
+            transform: scale(1.3);
+        }
+
+        /* ===== Back to top ===== */
+        #backToTop {
+            position: fixed;
+            right: 24px;
+            bottom: 24px;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: none;
+            background: var(--ink);
+            color: #fff;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-lift);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+            z-index: 110;
+        }
+        #backToTop.show { opacity: 1; visibility: visible; transform: translateY(0); }
+        #backToTop:hover { background: var(--accent-green); }
+
+        /* Focus visibility for keyboard users */
+        a:focus-visible, button:focus-visible {
+            outline: 2px solid var(--accent-gold);
+            outline-offset: 2px;
+        }
+
+        /* ===== Responsive ===== */
+        @media (max-width: 1100px) {
+            .side-toc { display: none; }
+        }
+        @media (min-width: 1101px) {
+            .page-wrap { padding-right: 220px; }
+        }
+        @media (max-width: 768px) {
+            .page-wrap { padding: 2rem 1rem 3rem; }
+            .chart-card { padding: 16px 10px; }
+            .chapter { margin-bottom: 3rem; }
+            .conclusion-card { padding: 1.6rem; }
+        }
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="90" tabindex="0">
+
+    <!-- ===== Hero Landing ===== -->
+    <header class="hero-landing">
+        <div class="container-lg">
+            <h1>Defeating intuition but losing to a draw: A data model's football prediction experiment</h1>
+            <p class="hero-sub">An analysis of 494 matches using a Poisson distribution model.</p>
+            <div class="hero-badges d-flex flex-wrap justify-content-center gap-2">
+                <span class="badge badge-outline">494 backtest matches</span>
+                <span class="badge badge-outline">Poisson distribution</span>
+                <span class="badge badge-outline">2,469 training matches</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== Sticky Section Navigation (Bootstrap) ===== -->
+    <nav id="mainNav" class="navbar navbar-expand-lg navbar-light bg-white section-nav sticky-top">
+        <div class="container-lg">
+            <a class="navbar-brand fw-bold d-lg-none" href="#intro">Football Prediction</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navMenu" aria-controls="navMenu"
+                    aria-expanded="false" aria-label="Toggle navigation menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#intro">Introduction</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#chart1-sec">1. Beating the Baseline</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#chart2-sec">2. The Missing Draws</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#chart3-sec">3. Where the Model Fails</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#conclusion">Conclusion</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== Floating Side TOC ===== -->
+    <aside class="side-toc" id="sideToc" aria-label="Section table of contents">
+        <ul>
+            <li><a href="#intro"><span class="dot"></span>Introduction</a></li>
+            <li><a href="#chart1-sec"><span class="dot"></span>Beating the Baseline</a></li>
+            <li><a href="#chart2-sec"><span class="dot"></span>The Missing Draws</a></li>
+            <li><a href="#chart3-sec"><span class="dot"></span>Where the Model Fails</a></li>
+            <li><a href="#conclusion"><span class="dot"></span>Conclusion</a></li>
+        </ul>
+    </aside>
+
+    <main class="container-lg page-wrap">
+
+        <!-- ===== Introduction ===== -->
+        <section id="intro" class="chapter reveal">
+            <div class="chapter-header">
+                <h2>Introduction</h2>
+            </div>
+            <div class="pull-quote reveal">
+                The ball is round—does this still apply in the data age?
+            </div>
+            <div class="text-block">
+                To find the answer, I built a database containing 2,469 real matches from the top five European leagues and wrote a win rate prediction model based on the Poisson distribution.
+            </div>
+            <div class="text-block">
+                In the most recent 494 backtests, this model achieved an accuracy rate of 51.8%, successfully beating the baseline of 46.4% for the "blindly predicting all home wins" approach. However, this seemingly intelligent AI revealed a fatal blind spot: it never predicted a draw in any of the 494 matches.
+            </div>
+        </section>
+
+        <!-- ===== Chapter 1 ===== -->
+        <section id="chart1-sec" class="chapter reveal">
+            <div class="chapter-header">
+                <h2>1. Beating the Baseline</h2>
+            </div>
+            <figure class="chart-card reveal" id="chart1" aria-label="Bar chart comparing model accuracy with the baseline"></figure>
+            <div class="caption">Chart 1: The model achieved 51.8% accuracy, outperforming the naive baseline of always guessing a Home Win.</div>
+            <div class="pull-quote reveal">
+                51.8% versus 46.4%, the data does indeed offer a slightly better chance of winning than intuition suggests.
+            </div>
+            <div class="text-block">
+                The model won, but it was a close call. This means my model isn't just guessing; it has actually learned certain patterns from historical data—such as the dominance of certain teams at home or the scoring habits of certain matchup combinations.
+            </div>
+            <div class="text-block">
+                However, this also means that even with data support, nearly half of the match results are still unpredictable by humans (and machines). That's precisely the charm of football.
+            </div>
+        </section>
+
+        <!-- ===== Chapter 2 ===== -->
+        <section id="chart2-sec" class="chapter reveal">
+            <div class="chapter-header">
+                <h2>2. The Missing Draws</h2>
+            </div>
+            <figure class="chart-card reveal" id="chart2" aria-label="Pie chart of predicted outcomes"></figure>
+            <div class="caption">Chart 2: Out of 494 matches, the model predicted 0 draws. Why? Because mathematically, a draw's probability rarely exceeds the highest win probability.</div>
+            <div class="pull-quote reveal">
+                The "Draw" Killed by the Algorithm
+            </div>
+            <div class="text-block">
+                The data reveals an extreme phenomenon: in 494 test matches, the model predicted 407 home wins, 87 away wins, and 0 draws.
+            </div>
+            <div class="text-block">
+                Why? This isn't a bug in the code. In statistical formulas, the probability of a draw (usually between 25% and 30%) will never be higher than the highest winning probability of either the home or away team. In pursuit of the "optimal solution," the model selectively ignores the most common deadlocks on the field. It becomes an extreme "home team always wins" believer.
+            </div>
+        </section>
+
+        <!-- ===== Chapter 3 ===== -->
+        <section id="chart3-sec" class="chapter reveal">
+            <div class="chapter-header">
+                <h2>3. Where the Model Fails</h2>
+            </div>
+            <figure class="chart-card reveal" id="chart3" aria-label="Confusion matrix heatmap of predicted versus actual outcomes"></figure>
+            <div class="caption">Chart 3: The confusion matrix reveals the model's blind spot: it stubbornly predicted Home Wins (H) for 110 matches that actually ended in Draws (D).</div>
+            <div class="pull-quote reveal">
+                Machines' Lack of Understanding of "Human Nature"
+            </div>
+            <div class="text-block">
+                The confusion matrix shows that 110 matches that actually ended in a draw were stubbornly misjudged by the model as home wins.
+            </div>
+            <p class="text-block">The system calculated the top 5 matches with the highest probability of a draw (proving the system understands the concept of draws):</p>
+            <div class="table-responsive">
+                <table class="table table-hover align-middle data-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">MatchID</th>
+                            <th scope="col">Home_Prob</th>
+                            <th scope="col">Draw_Prob</th>
+                            <th scope="col">Away_Prob</th>
+                            <th scope="col">Actual</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>15399</td><td>40.7</td><td>30.9</td><td>28.4</td><td>D</td></tr>
+                        <tr><td>14737</td><td>32.9</td><td>29.8</td><td>37.3</td><td>A</td></tr>
+                        <tr><td>14296</td><td>38.5</td><td>29.7</td><td>31.8</td><td>D</td></tr>
+                        <tr><td>16571</td><td>40.1</td><td>29.7</td><td>30.2</td><td>H</td></tr>
+                        <tr><td>16400</td><td>47.1</td><td>29.6</td><td>23.3</td><td>A</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="text-block">
+                In fact, my Poisson model does calculate the probability of a draw. In matches where the system calculates the "highest probability of a draw" (e.g., MatchID 15399), the probability of a draw reaches 30.9%, but the probability of a home win is 40.7%. The algorithm ultimately chooses the higher probability home win.
+            </div>
+            <div class="text-block">
+                Machines can calculate the expected value of goals for both teams, but they cannot calculate the conservative approach of strong teams away from home or the tenacious defense of weak teams in the penalty area. This is not a failure of technology, but rather a limitation of the data model's understanding of "human behavior."
+            </div>
+        </section>
+
+        <!-- ===== Conclusion ===== -->
+        <section id="conclusion" class="chapter reveal">
+            <div class="conclusion-card">
+                <h2>4. Conclusion: Data can predict trends, but it cannot determine the future</h2>
+                <div class="text-block" style="color:#e2e8f0; margin-top:1rem;">
+                    The most valuable lesson I learned from this data experiment is that data can tell you trends, but it cannot determine the future for you.
+                </div>
+                <div class="text-block" style="color:#e2e8f0;">
+                    A 51.8% accuracy rate is not the end, but the starting point for the next optimization. Next time, I want to add red and yellow cards, injury and weather data, and even introduce machine learning algorithms to see if machines can truly learn the art of "draws."
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center py-4" style="color:var(--muted); font-size:0.9rem;">
+        (Football Prediction Model Visualization's Technical Details: This project used Python (Pandas, SQLite) to process 2,469 historical matches, employed the Poisson distribution to predict the expected value of goals, and used D3.js for front-end data visualization.)
+    </footer>
+
+    <button id="backToTop" aria-label="Back to top" title="Back to top">&#8679;</button>
+    <div id="tooltip" class="tooltip-d3"></div>
+
+    <!-- Bootstrap bundle (jsDelivr) -->
+    <script src="https://fastly.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const tooltip = d3.select("#tooltip");
+
+        /* ==========================================
+           CHART 1: Bar Chart (Accuracy vs Baseline)
+           ========================================== */
+        function renderChart1() {
+            const container = d3.select("#chart1");
+            container.selectAll("svg").remove();
+
+            const data1 = [
+                { label: "Model Accuracy", value: 51.8 },
+                { label: "Baseline (Always Home)", value: 46.4 }
+            ];
+
+            const wrapW = Math.min(container.node().clientWidth || 600, 600);
+            const margin1 = { top: 30, right: 30, bottom: 50, left: 60 };
+            const width1 = wrapW - margin1.left - margin1.right;
+            const height1 = 400 - margin1.top - margin1.bottom;
+
+            const svg1 = container.append("svg")
+                .attr("viewBox", `0 0 ${width1 + margin1.left + margin1.right} ${height1 + margin1.top + margin1.bottom}`)
+                .append("g")
+                .attr("transform", `translate(${margin1.left},${margin1.top})`);
+
+            const x1 = d3.scaleBand()
+                .domain(data1.map(d => d.label))
+                .range([0, width1])
+                .padding(0.4);
+            const y1 = d3.scaleLinear().domain([0, 100]).range([height1, 0]);
+
+            svg1.append("g")
+                .attr("transform", `translate(0,${height1})`)
+                .call(d3.axisBottom(x1).tickSize(0))
+                .style("font-size", "14px");
+            svg1.append("g")
+                .call(d3.axisLeft(y1).ticks(5).tickFormat(d => d + "%"))
+                .style("font-size", "14px");
+            svg1.append("text")
+                .attr("transform", "rotate(-90)")
+                .attr("y", -45)
+                .attr("x", -height1 / 2)
+                .attr("text-anchor", "middle")
+                .style("font-size", "14px")
+                .text("Accuracy (%)");
+
+            svg1.selectAll("rect")
+                .data(data1)
+                .enter()
+                .append("rect")
+                .attr("x", d => x1(d.label))
+                .attr("y", d => y1(d.value))
+                .attr("width", x1.bandwidth())
+                .attr("height", d => height1 - y1(d.value))
+                .attr("fill", (d, i) => i === 0 ? "#2a9d8f" : "#8a94a6")
+                .attr("rx", 6)
+                .on("mouseover", (event, d) => {
+                    tooltip.style("opacity", 1)
+                        .html(`${d.label}: ${d.value}%`)
+                        .style("left", (event.pageX + 10) + "px")
+                        .style("top", (event.pageY - 28) + "px");
+                })
+                .on("mouseout", () => tooltip.style("opacity", 0));
+
+            svg1.selectAll(".bar-label")
+                .data(data1)
+                .enter()
+                .append("text")
+                .attr("x", d => x1(d.label) + x1.bandwidth() / 2)
+                .attr("y", d => y1(d.value) - 10)
+                .attr("text-anchor", "middle")
+                .style("font-size", "16px")
+                .style("font-weight", "bold")
+                .text(d => d.value + "%");
+        }
+
+        /* ==========================================
+           CHART 2: Pie Chart (Prediction Distribution)
+           ========================================== */
+        function renderChart2() {
+            const container = d3.select("#chart2");
+            container.selectAll("svg").remove();
+            container.selectAll(".pie-legend").remove();
+
+            const data2 = [
+                { label: "Home Win (H)", value: 407, color: "#264653" },
+                { label: "Draw (D)", value: 0, color: "#f4a261" },
+                { label: "Away Win (A)", value: 87, color: "#e76f51" }
+            ];
+
+            const wrapW = Math.min(container.node().clientWidth || 700, 700);
+            const width2 = wrapW;
+            const height2 = 360;
+            const radius = Math.min(width2, height2) / 2 - 50;
+
+            const svg2 = container.append("svg")
+                .attr("viewBox", `0 0 ${width2} ${height2}`)
+                .append("g")
+                .attr("transform", `translate(${width2 / 2},${height2 / 2})`);
+
+            const pie = d3.pie().value(d => d.value).sort(null);
+            const arc = d3.arc().innerRadius(0).outerRadius(radius);
+
+            svg2.selectAll("path.arc")
+                .data(pie(data2))
+                .enter()
+                .append("path")
+                .attr("class", "arc")
+                .attr("d", arc)
+                .attr("fill", d => d.data.color)
+                .attr("stroke", "white")
+                .style("stroke-width", "2px")
+                .on("mouseover", (event, d) => {
+                    tooltip.style("opacity", 1)
+                        .html(`${d.data.label}: ${d.data.value} matches`)
+                        .style("left", (event.pageX + 10) + "px")
+                        .style("top", (event.pageY - 28) + "px");
+                })
+                .on("mouseout", () => tooltip.style("opacity", 0));
+
+            // HTML legend below the pie (responsive, wraps on narrow screens)
+            const legend = container.append("div")
+                .attr("class", "pie-legend d-flex flex-wrap justify-content-center gap-4 mt-2");
+            legend.selectAll(".legend-item")
+                .data(data2)
+                .enter()
+                .append("div")
+                .attr("class", "d-flex align-items-center gap-2")
+                .html(d =>
+                    `<span style="display:inline-block;width:18px;height:18px;border-radius:4px;background:${d.color};"></span>` +
+                    `<span style="font-size:14px;color:#41506b;">${d.label} (${d.value})</span>`
+                );
+        }
+
+        /* ==========================================
+           CHART 3: Confusion Matrix (3 x 3 Heatmap)
+           ========================================== */
+        function renderChart3() {
+            const container = d3.select("#chart3");
+            container.selectAll("svg").remove();
+
+            const data3 = [
+                { actual: "Actual Away (A)",  predicted: "Predicted Away (A)",  count: 47 },
+                { actual: "Actual Away (A)",  predicted: "Predicted Draw (D)",  count: 0 },
+                { actual: "Actual Away (A)",  predicted: "Predicted Home (H)",  count: 88 },
+                { actual: "Actual Draw (D)",  predicted: "Predicted Away (A)",  count: 20 },
+                { actual: "Actual Draw (D)",  predicted: "Predicted Draw (D)",  count: 0 },
+                { actual: "Actual Draw (D)",  predicted: "Predicted Home (H)",  count: 110 },
+                { actual: "Actual Home (H)",   predicted: "Predicted Away (A)",  count: 20 },
+                { actual: "Actual Home (H)",   predicted: "Predicted Draw (D)",  count: 0 },
+                { actual: "Actual Home (H)",   predicted: "Predicted Home (H)",  count: 209 }
+            ];
+
+            const actualStates = ["Actual Away (A)", "Actual Draw (D)", "Actual Home (H)"];
+            const predictedStates = ["Predicted Away (A)", "Predicted Draw (D)", "Predicted Home (H)"];
+
+            const wrapW = Math.min(container.node().clientWidth || 600, 600);
+            const margin3 = { top: 50, right: 30, bottom: 50, left: 120 };
+            const width3 = 720 - margin3.left - margin3.right;
+            const height3 = 400 - margin3.top - margin3.bottom;
+
+            const svg3 = container.append("svg")
+                .attr("viewBox", `0 0 ${width3 + margin3.left + margin3.right} ${height3 + margin3.top + margin3.bottom}`)
+                .append("g")
+                .attr("transform", `translate(${margin3.left},${margin3.top})`);
+
+            const x3 = d3.scaleBand().range([0, width3]).domain(predictedStates).padding(0.02);
+
+            const y3 = d3.scaleBand().range([0, height3]).domain(actualStates).padding(0.05);
+            const colorScale = d3.scaleSequential()
+                .interpolator(d3.interpolateBlues)
+                .domain([0, 210]);
+
+            svg3.append("g")
+                .attr("transform", `translate(0,${height3})`)
+                .call(d3.axisBottom(x3)
+                    .tickSize(0)
+                    .tickFormat(d => d.match(/\((.)\)/)[1])
+                )
+                .style("font-size", "14px");
+
+            svg3.append("g")
+                .call(d3.axisLeft(y3).tickSize(0))
+                .style("font-size", "13px");
+
+            // Axis group titles
+            svg3.append("text")
+                .attr("x", width3 / 2)
+                .attr("y", height3 + 38)
+                .attr("text-anchor", "middle")
+                .style("font-size", "13px")
+                .style("font-weight", "600")
+                .text("Predicted");
+            svg3.append("text")
+                .attr("transform", "rotate(-90)")
+                .attr("x", -height3 / 2)
+                .attr("y", -100)
+                .attr("text-anchor", "middle")
+                .style("font-size", "13px")
+                .style("font-weight", "600")
+                .text("Actual");
+
+            svg3.selectAll("rect.cell")
+                .data(data3)
+                .enter()
+                .append("rect")
+                .attr("class", "cell")
+                .attr("x", d => x3(d.predicted))
+                .attr("y", d => y3(d.actual))
+                .attr("width", x3.bandwidth())
+                .attr("height", y3.bandwidth())
+                .style("fill", d => colorScale(d.count))
+                .style("stroke", "white")
+                .style("stroke-width", "2px")
+                .on("mouseover", (event, d) => {
+                    tooltip.style("opacity", 1)
+                        .html(`${d.actual} &rarr; ${d.predicted}: ${d.count} matches`)
+                        .style("left", (event.pageX + 10) + "px")
+                        .style("top", (event.pageY - 28) + "px");
+                })
+                .on("mouseout", () => tooltip.style("opacity", 0));
+
+            svg3.selectAll(".cell-label")
+                .data(data3)
+                .enter()
+                .append("text")
+                .attr("class", "cell-label")
+                .attr("x", d => x3(d.predicted) + x3.bandwidth() / 2)
+                .attr("y", d => y3(d.actual) + y3.bandwidth() / 2)
+                .attr("text-anchor", "middle")
+                .attr("dominant-baseline", "central")
+                .style("font-size", d => {
+                    if(d.count === 0) return "0px";
+                    if(d.count >=100) return "16px";
+                    return "14px";
+                })
+                .style("font-weight", "bold")
+                .style("fill", d => d.count > 100 ? "white" : "#14213d")
+                .text(d => d.count === 0 ? "" : d.count);
+        }
+
+        /* ===== Render all charts (also on resize) ===== */
+        function renderAll() {
+            renderChart1();
+            renderChart2();
+            renderChart3();
+        }
+        renderAll();
+
+        let resizeTimer;
+        window.addEventListener("resize", () => {
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(renderAll, 200);
+        });
+
+        /* ===== Scroll Reveal / Fade-in Animation ===== */
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("is-visible");
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15 });
+        document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
+
+        /* ===== Side TOC Scroll-Spy + visibility after hero ===== */
+        const tocLinks = document.querySelectorAll(".side-toc a");
+        const tocSections = [...tocLinks]
+            .map(link => document.querySelector(link.getAttribute("href")))
+            .filter(Boolean);
+
+        const tocObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    tocLinks.forEach(link =>
+                        link.classList.toggle("active",
+                            link.getAttribute("href") === "#" + entry.target.id)
+                    );
+                }
+            });
+        }, { rootMargin: "-40% 0px -55% 0px" });
+        tocSections.forEach(sec => tocObserver.observe(sec));
+
+        const sideToc = document.getElementById("sideToc");
+        const backToTop = document.getElementById("backToTop");
+
+        function onScroll() {
+            const heroHeight = document.querySelector(".hero-landing").offsetHeight;
+            const pastHero = window.scrollY > heroHeight - 120;
+            sideToc.classList.toggle("toc-visible", pastHero);
+            backToTop.classList.toggle("show", window.scrollY > 400);
+        }
+        window.addEventListener("scroll", onScroll, { passive: true });
+        onScroll();
+
+        backToTop.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+
+        /* Close mobile menu after clicking a link */
+        const navMenu = document.getElementById("navMenu");
+        document.querySelectorAll(".nav-link").forEach(link => {
+            link.addEventListener("click", () => {
+                if (navMenu.classList.contains("show")) {
+                    const collapse = bootstrap.Collapse.getOrCreateInstance(navMenu);
+                    collapse.hide();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
